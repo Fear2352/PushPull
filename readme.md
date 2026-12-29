@@ -1,6 +1,6 @@
 # Production access
 
-The live site at https://push-pull.com is gated by HTTP Basic auth — when you open the URL in a browser, a native popup will ask for credentials before the page loads.
+The live site at https://push-pull.com (not live anymore) is gated by HTTP Basic auth — when you open the URL in a browser, a native popup will ask for credentials before the page loads.
 
 - **Username:** `neumann_pb_wp`
 - **Password:** `pushpull_pb_wp_0428`
