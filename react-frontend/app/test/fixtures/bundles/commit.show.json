@@ -1,0 +1,179 @@
+{
+  "data": {
+    "created_at": "2026-04-18T13:18:12.000000Z",
+    "creator": {
+      "id": 921,
+      "username": "fixture_alice"
+    },
+    "exercises": [
+      {
+        "exercise": {
+          "created_at": "2026-04-18T13:18:12.000000Z",
+          "creator": {
+            "id": 921,
+            "username": "fixture_alice"
+          },
+          "description": "Bench Press description.",
+          "forked_origin_id": null,
+          "id": 1061,
+          "is_forked": false,
+          "is_library": true,
+          "is_starred": false,
+          "muscles": [
+            {
+              "category_id": 1696,
+              "category_name": "primary",
+              "muscle_display_name": "Middle chest (pectoralis major sternal head)",
+              "muscle_group_display_name": "Chest (pectoralis)",
+              "muscle_group_id": 9041,
+              "muscle_group_name": "Chest",
+              "muscle_id": 64980,
+              "muscle_name": "Middle chest"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+              "muscle_group_display_name": "Triceps (extensores brachii)",
+              "muscle_group_id": 9047,
+              "muscle_group_name": "Triceps",
+              "muscle_id": 65016,
+              "muscle_name": "Triceps long head"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_display_name": "Front delts (deltoideus anterior)",
+              "muscle_group_display_name": "Shoulders (deltoideus)",
+              "muscle_group_id": 9045,
+              "muscle_group_name": "Shoulders",
+              "muscle_id": 65008,
+              "muscle_name": "Front delts"
+            }
+          ],
+          "name": "Bench Press",
+          "slug": "bench-press",
+          "stars_count": 0,
+          "updated_at": "2026-04-18T13:18:12.000000Z",
+          "visibility": "public",
+          "visibility_type_id": 1696
+        },
+        "uuid": "d1f13306-dbde-4dbb-8bdd-4342456dc173"
+      },
+      {
+        "exercise": {
+          "created_at": "2026-04-18T13:18:12.000000Z",
+          "creator": {
+            "id": 921,
+            "username": "fixture_alice"
+          },
+          "description": "Overhead Press description.",
+          "forked_origin_id": null,
+          "id": 1064,
+          "is_forked": false,
+          "is_library": true,
+          "is_starred": false,
+          "muscles": [
+            {
+              "category_id": 1696,
+              "category_name": "primary",
+              "muscle_display_name": "Front delts (deltoideus anterior)",
+              "muscle_group_display_name": "Shoulders (deltoideus)",
+              "muscle_group_id": 9045,
+              "muscle_group_name": "Shoulders",
+              "muscle_id": 65008,
+              "muscle_name": "Front delts"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_display_name": "Side delts (deltoideus lateralis)",
+              "muscle_group_display_name": "Shoulders (deltoideus)",
+              "muscle_group_id": 9045,
+              "muscle_group_name": "Shoulders",
+              "muscle_id": 65009,
+              "muscle_name": "Side delts"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+              "muscle_group_display_name": "Triceps (extensores brachii)",
+              "muscle_group_id": 9047,
+              "muscle_group_name": "Triceps",
+              "muscle_id": 65016,
+              "muscle_name": "Triceps long head"
+            }
+          ],
+          "name": "Overhead Press",
+          "slug": "overhead-press",
+          "stars_count": 0,
+          "updated_at": "2026-04-18T13:18:12.000000Z",
+          "visibility": "public",
+          "visibility_type_id": 1696
+        },
+        "uuid": "5468bed9-0c99-4912-9616-88760368aded"
+      },
+      {
+        "exercise": {
+          "created_at": "2026-04-18T13:18:12.000000Z",
+          "creator": {
+            "id": 922,
+            "username": "fixture_bob"
+          },
+          "description": "Deadlift description.",
+          "forked_origin_id": null,
+          "id": 1062,
+          "is_forked": false,
+          "is_library": true,
+          "is_starred": false,
+          "muscles": [
+            {
+              "category_id": 1696,
+              "category_name": "primary",
+              "muscle_display_name": "Iliocostalis (iliocostalis)",
+              "muscle_group_display_name": "Lower Back (dorsum inferius)",
+              "muscle_group_id": 9044,
+              "muscle_group_name": "Lower Back",
+              "muscle_id": 64999,
+              "muscle_name": "Iliocostalis"
+            },
+            {
+              "category_id": 1696,
+              "category_name": "primary",
+              "muscle_display_name": "Biceps femoris long head (biceps femoris caput longum)",
+              "muscle_group_display_name": "Hamstrings (ischiocrurales)",
+              "muscle_group_id": 9052,
+              "muscle_group_name": "Hamstrings",
+              "muscle_id": 65049,
+              "muscle_name": "Biceps femoris long head"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_display_name": "Gluteus maximus (gluteus maximus)",
+              "muscle_group_display_name": "Glutes (glutei)",
+              "muscle_group_id": 9053,
+              "muscle_group_name": "Glutes",
+              "muscle_id": 65053,
+              "muscle_name": "Gluteus maximus"
+            }
+          ],
+          "name": "Deadlift",
+          "slug": "deadlift",
+          "stars_count": 0,
+          "updated_at": "2026-04-18T13:18:12.000000Z",
+          "visibility": "public",
+          "visibility_type_id": 1696
+        },
+        "uuid": "60ea03e7-b06b-49b5-bb06-284e6552b42c"
+      }
+    ],
+    "hash": "d875cfaf8eb92ee9aead9aecbbf001c55ac7388ce4f4d43cd6ca56272783c275",
+    "id": 184,
+    "merge_parent_commit_id": null,
+    "message": "Add deadlift message.",
+    "name": "Add deadlift",
+    "parent_commit_id": 182
+  }
+}

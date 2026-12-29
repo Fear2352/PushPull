@@ -1,0 +1,86 @@
+# Main HTTPS server — React / Next.js frontend
+server {
+  listen 443 ssl;
+  server_name ${NGINX_REACT_FRONTEND_DOMAIN};
+
+  # SSL settings
+  ssl_certificate     ${NGINX_SSL_CERT_DIR}/${SSL_CERT_FILENAME};
+  ssl_certificate_key ${NGINX_SSL_CERT_DIR}/${SSL_CERT_KEY_FILENAME};
+
+  ssl_protocols TLSv1.2 TLSv1.3;
+  ssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES128-GCM-SHA256;
+  ssl_prefer_server_ciphers off;
+
+  # Security headers
+  add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+  add_header X-Content-Type-Options    "nosniff"                              always;
+  add_header X-Frame-Options           "SAMEORIGIN"                           always;
+  add_header Referrer-Policy           "strict-origin-when-cross-origin"      always;
+  add_header Permissions-Policy        "geolocation=(), microphone=(), camera=()" always;
+
+  # Reaudit 1 M3: lightweight internal health endpoint. Matched BEFORE the
+  # catch-all location so it never hits the upstream and never logs.
+  location = /health {
+    access_log off;
+    add_header Content-Type text/plain;
+    return 200 "ok\n";
+  }
+
+  # Phase A Phase 5 fix: Next.js emits 30+ parallel static-asset
+  # requests on every page load (turbopack chunk-per-component).
+  # The generic `limit_req zone=frontend burst=50 nodelay` throttles
+  # half of them to 503 in dev, which then 503s critical hydration
+  # chunks, which then breaks React hydration silently — found while
+  # building the Playwright auth spec. Static assets under
+  # `/_next/static/` are cache-keyed by content hash and inherently
+  # safe to serve without rate limiting.
+  location /_next/static/ {
+    resolver 127.0.0.11 valid=30s;
+    set $frontend_upstream "${NGINX_REACT_FRONTEND_DOCKER_URL}";
+    proxy_pass $frontend_upstream;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+  }
+
+  location / {
+    limit_req zone=frontend burst=50 nodelay;
+
+    resolver 127.0.0.11 valid=30s;
+    set $frontend_upstream "${NGINX_REACT_FRONTEND_DOCKER_URL}";
+    proxy_pass $frontend_upstream;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+
+    # Required for Next.js HMR websocket in dev
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection 'upgrade';
+    proxy_cache_bypass $http_upgrade;
+  }
+}
+
+# HTTP → HTTPS redirect (covers plain domain and www.)
+server {
+  listen 80;
+  server_name ${NGINX_REACT_FRONTEND_DOMAIN} www.${NGINX_REACT_FRONTEND_DOMAIN};
+  return 301 https://${NGINX_REACT_FRONTEND_DOMAIN}$request_uri;
+}
+
+# www HTTPS → non-www HTTPS redirect
+server {
+  listen 443 ssl;
+  server_name www.${NGINX_REACT_FRONTEND_DOMAIN};
+
+  ssl_certificate     ${NGINX_SSL_CERT_DIR}/${SSL_CERT_FILENAME};
+  ssl_certificate_key ${NGINX_SSL_CERT_DIR}/${SSL_CERT_KEY_FILENAME};
+
+  ssl_protocols TLSv1.2 TLSv1.3;
+  ssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES128-GCM-SHA256;
+  ssl_prefer_server_ciphers off;
+
+  return 301 https://${NGINX_REACT_FRONTEND_DOMAIN}$request_uri;
+}

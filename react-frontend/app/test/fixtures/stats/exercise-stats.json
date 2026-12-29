@@ -1,0 +1,13 @@
+{
+  "data": {
+    "estimated_1rm_progression": [],
+    "personal_records": {
+      "best_estimated_1rm": null,
+      "heaviest_weight": null,
+      "highest_volume_set": null,
+      "most_reps": null
+    },
+    "recent_sets": [],
+    "volume_over_time": []
+  }
+}

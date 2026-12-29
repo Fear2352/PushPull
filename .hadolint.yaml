@@ -1,0 +1,38 @@
+# Project-wide hadolint config.
+#
+# Every rule listed here has already been triaged as impractical or
+# intentional in documentation/audits/infrastructure.md § "hadolint —
+# 2026-04-11 (Reaudit 1 Phase 5.9)". Disabling them in a committed
+# config is the path prescribed by the Phase A Phase 10 edge case
+# ("Use a .hadolint.yaml at repo root to ignore specific rules if they
+# cause false positives. Do NOT disable security-relevant rules.").
+#
+# If you're adding a NEW rule to this list, first open an audit entry
+# explaining why the project's architecture makes the rule impractical.
+
+ignored:
+  # DL3002: Last USER should not be root.
+  # Reason: every service Dockerfile uses a root-owned entrypoint that
+  # chowns bind-mounted paths (dev) or seeds Docker secrets into env
+  # (prod) BEFORE dropping privileges via gosu / su-exec. Moving USER to
+  # a non-root account in the Dockerfile would break the entrypoint's
+  # ability to fix up file ownership. Standard pattern for user-
+  # switching entrypoints.
+  - DL3002
+
+  # DL3008: Pin apt-get package versions.
+  # Reason: makes image rebuilds brittle across upstream point-release
+  # bumps and provides little additional reproducibility (the base image
+  # SHA already pins the upstream package set). Revisit only if supply-
+  # chain reproducibility becomes a concrete requirement.
+  - DL3008
+
+  # DL3018: Pin apk package versions.
+  # Reason: same as DL3008, applied to Alpine-based images.
+  - DL3018
+
+  # DL3059: Multiple consecutive RUN instructions.
+  # Reason: cosmetic. Merging RUN layers saves a few layer entries but
+  # the current split improves readability of multi-step build logic
+  # (install deps → verify → clean). Not worth the legibility cost.
+  - DL3059

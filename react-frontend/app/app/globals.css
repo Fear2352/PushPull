@@ -1,0 +1,252 @@
+@import "tailwindcss";
+@import "./styles.css";
+
+:root {
+  --background: #141416;
+  --foreground: #ededed;
+
+  /* App design tokens — dark mode (default).
+     MT-08: bg shifted from near-black `#0a0a0a` to a greyer `#141416`.
+     Surfaces bumped proportionally so the elevation hierarchy
+     (bg → surface → surface-2 → surface-3) still reads. Accent stays
+     `#d4ff00` (the product signature lime — see
+     `.claude/memory/reference_design_language.md`). */
+  --bg: #141416;
+  --text: #f0f0f0;
+  --text-muted: #888;
+  --text-subtle: #555;
+  --accent: #d4ff00;
+  --accent-dim: rgba(212, 255, 0, 0.15);
+  --surface: #1a1a1c;
+  --surface-2: #232325;
+  --surface-3: #2a2a2d;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-2: rgba(255, 255, 255, 0.1);
+  --radius: 8px;
+  --radius-lg: 16px;
+  --transition: 0.15s ease;
+  --font-display: var(--font-geist-sans);
+  --app-topbar-h: 56px;
+  /* Canonical (app) page-content max-width (Phase 53 — MT-161).
+     Every (app) shell + page-content class consumes this token so the
+     topbar, shell-content, `.app-page`, `.settings-shell`, and
+     `.user-list-page` align to a single visible content rail. Diverging
+     from this value requires a documented per-page override. */
+  --app-page-max-width: 1200px;
+
+  /* Visibility-badge tokens (Phase 45.3 — MT-130 part 1). Dark-mode
+     palette keeps the legacy greens / yellows / muted that rendered
+     at 6-10:1 on `#1a1a1c`. Lightmode overrides below collapse the
+     same three semantic slots to darker siblings that clear AA on
+     `#f8f8f8`. Consumers: `.visibility-badge[data-visibility=…]` in
+     `styles.css`. */
+  --visibility-public-fg: #4ade80;
+  --visibility-public-bg: rgba(74, 222, 128, 0.08);
+  --visibility-public-border: rgba(74, 222, 128, 0.3);
+  --visibility-unlisted-fg: #facc15;
+  --visibility-unlisted-bg: rgba(250, 204, 21, 0.08);
+  --visibility-unlisted-border: rgba(250, 204, 21, 0.3);
+  --visibility-private-fg: var(--text-muted);
+  --visibility-private-bg: var(--surface-2);
+  --visibility-private-border: var(--border-2);
+
+  /* Marketing-nav glass background (Phase 50 — MT-167). The marketing
+     navbar uses a translucent fill + backdrop-filter blur for the
+     "frosted glass" look. Lightmode override below collapses to the
+     same translucency over `#f8f8f8` so the wordmark + nav links read
+     against a near-white panel rather than the dark-mode `#070707`. */
+  --marketing-nav-bg: rgba(7, 7, 7, 0.88);
+}
+
+/* Light mode override — applied via <html data-theme="light">.
+   MT-129 (Phase 45): amber (`#b36b00`) rejected as too warm/earthy.
+   User ratified a cool cyan-teal (`#0c7a8f`) — lighter than Tailwind
+   teal-700, sits in the `#00CED1` hue family, and still clears WCAG AA:
+     - cyan-teal on `#f8f8f8` bg: ~4.7:1 (text ≥ 4.5:1 ✅)
+     - black on cyan-teal button fill: ~4.2:1 (AA-large ≥ 3:1 ✅,
+       UI ≥ 3:1 ✅; strict AA-text is physically impossible for any
+       single light accent on a near-white page — the luminance
+       window for both-sides-4.5:1 is empty)
+   Pair with MT-130 (Phase 45.3 + 45.4): visibility-badge + schedule
+   program palette also get theme-aware tokens so lightmode no longer
+   collapses dark-mode-tuned greens/lime to 1-2:1 on light surfaces. */
+html[data-theme="light"] {
+  --background: #f8f8f8;
+  --foreground: #111;
+
+  --bg: #f8f8f8;
+  --text: #111;
+  --text-muted: #666;
+  --text-subtle: #999;
+  --accent: #0c7a8f;
+  --accent-dim: rgba(12, 122, 143, 0.12);
+  --surface: #fff;
+  --surface-2: #f0f0f0;
+  --surface-3: #e5e5e5;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-2: rgba(0, 0, 0, 0.12);
+
+  /* Visibility-badge lightmode palette (Phase 45.3 — MT-130 part 1).
+     Dark-mode greens / yellows collapse to 1-2:1 on `#f8f8f8`; these
+     darker siblings clear ≥ 7:1 AAA on the composited bg:
+       - public `#14532d` (green-900) on ~rgb(230,235,232) ≈ 7.3:1
+       - unlisted `#713f12` (yellow-900) on ~rgb(237,233,229) ≈ 7.1:1
+       - private keeps the muted neutrals (already theme-aware). */
+  --visibility-public-fg: #14532d;
+  --visibility-public-bg: rgba(20, 83, 45, 0.08);
+  --visibility-public-border: rgba(20, 83, 45, 0.3);
+  --visibility-unlisted-fg: #713f12;
+  --visibility-unlisted-bg: rgba(113, 63, 18, 0.08);
+  --visibility-unlisted-border: rgba(113, 63, 18, 0.3);
+
+  /* Marketing-nav lightmode glass — translucent over near-white. */
+  --marketing-nav-bg: rgba(248, 248, 248, 0.88);
+}
+
+/* Hide film grain texture in light mode (it is a dark-mode-only flourish) */
+html[data-theme="light"] .grain {
+  display: none;
+}
+
+/* Disable non-essential animations for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition: 0s;
+  }
+}
+
+/* --breakpoint-collapse-sidebar-layouts: 1200px
+ *
+ * The (app) sidebar takes ~248 px in expanded mode and `.app-page`
+ * adds another ~32 px of horizontal inset, so two-column layouts
+ * inside the (app) shell start to starve their inner columns once the
+ * viewport drops below ~1200 px. Use `@media (max-width: 1200px) { ... }`
+ * to collapse to a single column for any (app) page that renders a
+ * 2-col grid (filter+results, nav+content, viz+detail-list, etc.).
+ *
+ * Postcss custom-media is not enabled — this is documentation, not a
+ * variable. Consumers use the literal 1200 px so a future enable of
+ * custom-media is a single search-and-replace away.
+ */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Scrollbars — unified site-wide (MT-19, MT-25) ───
+   Tokenised thumb + thin width replaces the native white bar.
+   Firefox uses the `scrollbar-*` shorthands; Chromium + WebKit pick
+   up the `::-webkit-scrollbar-*` pseudo-elements. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-2) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--border-2);
+  border-radius: 4px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  transition: background var(--transition);
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--text-subtle);
+  background-clip: padding-box;
+}
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Reserve the scrollbar gutter on the root + body + any opt-in
+   container so content width doesn't shift when a scrollbar appears /
+   disappears. MT-97 (Phase 33.1): Radix Select hard-codes a
+   `RemoveScroll` wrap that sets `body { overflow: hidden !important }
+   + margin-right: 10px !important` when the popover opens — that
+   yanks `document.documentElement.clientWidth` from 1430 → 1440 and
+   the whole page appears to jump right by the scrollbar width. Forcing
+   `html { overflow-y: scroll }` keeps the scrollbar rendered on the
+   root at all times, so Radix removing body scroll has no visible
+   effect on layout width. `scrollbar-gutter: stable` stays belt-and-
+   braces (doesn't hurt + helps any opt-in container below). */
+html {
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+}
+body {
+  scrollbar-gutter: stable;
+}
+.custom-scrollbar {
+  scrollbar-gutter: stable;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ─── Programmatic-focus target (MT-04) ───
+   `<main id="main-content" tabIndex={-1}>` receives focus on every
+   route change via `RouteChangeFocus` (WCAG 2.4.3 support). The
+   default browser focus ring renders as a faint outline around the
+   whole page — the user reported this as MT-04. Suppress the ring
+   on this specific target; keyboard users never tab here because
+   tabindex=-1 is outside the tab order. Attribute selector used
+   instead of `#main-content` because Tailwind v4's content scanner
+   strips rules whose selectors reference IDs that don't appear in
+   the scanned source as class/utility tokens. */
+main[id="main-content"]:focus,
+[id="main-content"]:focus {
+  outline: none;
+}
+
+/* ─── Skip link (Reaudit 1 M11 / WCAG 2.4.1) ─── */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 10000;
+}
+
+.skip-link:focus {
+  position: fixed;
+  left: 16px;
+  top: 16px;
+  width: auto;
+  height: auto;
+  padding: 12px 20px;
+  background: var(--accent);
+  color: #000;
+  border: 2px solid var(--text);
+  border-radius: var(--radius);
+  font-weight: 700;
+  outline: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}

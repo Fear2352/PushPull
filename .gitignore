@@ -1,0 +1,106 @@
+# Misc / personal / secrets
+certs/
+
+# Certs
+*key
+*crt
+*.env.dev
+*.env.prod
+
+# Dev TLS certs are NEVER committed. Each dev runs `mkcert -install` once
+# per machine and `make dev-certs-generate` once per clone — the resulting
+# cert is signed by that dev's local CA and is only trusted on their host,
+# so committing would be negative value (polluted git + broken for every
+# other dev). The `certs/` directory rule above hides the whole folder;
+# keep the folder itself tracked via a .gitkeep so fresh clones have the
+# bind-mount target. Private keys (.key) stay ignored, full stop.
+!setup-config/dev/certs/
+!setup-config/dev/certs/.gitkeep
+
+# Prod dedicated-value secrets (passwords). The *key and *crt patterns
+# above catch the Laravel key and TLS files; these two need explicit
+# rules because they don't end in "key" or "crt".
+setup-config/prod/secrets/postgres_database_super_user_password
+setup-config/prod/secrets/postgres_database_api_user_password
+
+# Per-service dev env files (Reaudit 1 M5 split). The .example templates
+# under setup-config/dev/env/ are tracked; the real *.env.dev files are not.
+setup-config/dev/env/*.env.dev
+!setup-config/dev/env/*.env.dev.example
+
+# Node and frontend stuff
+node_modules/
+.next/
+dist/
+out/
+
+# PHP / Laravel
+vendor/
+.env
+*.sqlite
+storage/
+
+# Laravel `php artisan vendor:publish` outputs land under
+# `resources/views/vendor/` (mail templates, pagination views, etc.). The
+# `vendor/` rule above matches the path segment regardless of depth, so
+# without this negation the published views are silently ignored. Add new
+# negations here as additional vendor publishes land.
+!laravel-backend/app/resources/views/vendor/
+!laravel-backend/app/resources/views/vendor/**
+
+# Logs
+*.log
+storage/logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Windows metadata (WSL copies)
+*:Zone.Identifier
+
+# Test reports (generated, not tracked). Each subdir keeps a tracked
+# .gitkeep so the folder exists in fresh clones; negations allow it.
+reports/lighthouse/*.html
+reports/lighthouse/*.json
+reports/playwright/*
+!reports/playwright/.gitkeep
+reports/k6/*
+!reports/k6/.gitkeep
+
+# Playwright state
+tests/e2e/test-results/
+tests/e2e/.auth/
+react-frontend/app/playwright-report/
+react-frontend/app/test-results/
+/test-results/
+
+# MCP browser testing output (screenshots, traces). Keep the folder tracked
+# via .gitkeep so fresh clones have the target directory.
+.claude/mcp/results/*
+!.claude/mcp/results/.gitkeep
+
+# Playwright MCP server scratch directory — per-navigation YAML snapshots
+# and console logs the `@playwright/mcp` server writes during interactive
+# sessions. Accumulates to 1 MB+ per session; never intended for commit.
+.playwright-mcp/
+
+# Manual testing — user's raw notes aren't yet tracked as source; keep
+# out of source control until explicitly promoted into the audit file.
+# (No pattern — individual files under documentation/audits/manual-testing/
+# are staged by hand.)
+
+# Claude Code runtime
+.claude/scheduled_tasks.lock
+
+# Reference documents archive — sample school deliverables (BeeBudget /
+# RailPlot / SleepIn / Cerka) used as a structural template for the
+# Hungarian hand-in. Large binary blob; kept locally for drafting + matching
+# the Word styling, never intended for the repo.
+documentation/reference_docs.zip

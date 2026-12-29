@@ -1,0 +1,49 @@
+{
+  "_comment": "Canonical wire shape captured from WorkoutCommitTest.php::test_show_returns_commit_with_full_block_tree. Mirror for frontend fixture drift regressions (H2, Reaudit 1). `block_type` is a string — NOT an object.",
+  "data": {
+    "id": 1,
+    "name": "Initial commit",
+    "message": "First version",
+    "hash": "abc1234567890abcdef",
+    "parent_commit_id": null,
+    "merge_parent_commit_id": null,
+    "creator": { "id": 1, "username": "alice" },
+    "blocks": [
+      {
+        "uuid": "00000000-0000-0000-0000-000000000001",
+        "block_type_id": 1,
+        "block_type": "straight_set",
+        "order_index": 0,
+        "sets": 3,
+        "rest_after_round_seconds": 60,
+        "exercises": [
+          {
+            "uuid": "00000000-0000-0000-0000-000000000010",
+            "order_index": 0,
+            "target_rep_range_min": 8,
+            "target_rep_range_max": 12,
+            "exercise": {
+              "id": 1,
+              "name": "Bench Press",
+              "slug": "bench-press",
+              "description": null,
+              "creator": { "id": 1, "username": "alice" },
+              "visibility_type_id": 1,
+              "visibility": "public",
+              "is_library": true,
+              "is_forked": false,
+              "forked_origin_id": null,
+              "stars_count": 0,
+              "is_starred": false,
+              "created_at": "2026-04-01T00:00:00Z",
+              "updated_at": "2026-04-01T00:00:00Z",
+              "muscles": []
+            }
+          }
+        ],
+        "children": []
+      }
+    ],
+    "created_at": "2026-04-08T00:00:00Z"
+  }
+}

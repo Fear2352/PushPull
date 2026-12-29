@@ -1,0 +1,65 @@
+{
+  "data": [
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "hash": "3a4df111ce8651fa491fdb87608aa200fcce9496ae73c838742d4e6bdd746ba0",
+      "id": 167,
+      "merge_parent_commit_id": null,
+      "message": "Initial commit message.",
+      "name": "Initial commit",
+      "parent_commit_id": null
+    },
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "hash": "89982f829251f75e48b356aaf6f430218f5bb8470a4658411308a5ae5c64b11c",
+      "id": 168,
+      "merge_parent_commit_id": null,
+      "message": "Increase superset sets message.",
+      "name": "Increase superset sets",
+      "parent_commit_id": 167
+    }
+  ],
+  "links": {
+    "first": "https://api.push-pull.dev/users/fixture_alice/workouts/full-push-nested/commits?page=1",
+    "last": "https://api.push-pull.dev/users/fixture_alice/workouts/full-push-nested/commits?page=1",
+    "next": null,
+    "prev": null
+  },
+  "meta": {
+    "current_page": 1,
+    "from": 1,
+    "last_page": 1,
+    "links": [
+      {
+        "active": false,
+        "label": "&laquo; Previous",
+        "page": null,
+        "url": null
+      },
+      {
+        "active": true,
+        "label": "1",
+        "page": 1,
+        "url": "https://api.push-pull.dev/users/fixture_alice/workouts/full-push-nested/commits?page=1"
+      },
+      {
+        "active": false,
+        "label": "Next &raquo;",
+        "page": null,
+        "url": null
+      }
+    ],
+    "path": "https://api.push-pull.dev/users/fixture_alice/workouts/full-push-nested/commits",
+    "per_page": 20,
+    "to": 2,
+    "total": 2
+  }
+}

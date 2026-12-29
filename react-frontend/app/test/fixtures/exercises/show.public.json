@@ -1,0 +1,53 @@
+{
+  "data": {
+    "created_at": "2026-04-18T13:18:12.000000Z",
+    "creator": {
+      "id": 921,
+      "username": "fixture_alice"
+    },
+    "description": "Back Squat description.",
+    "forked_origin_id": null,
+    "id": 1063,
+    "is_forked": false,
+    "is_library": true,
+    "is_starred": false,
+    "muscles": [
+      {
+        "category_id": 1696,
+        "category_name": "primary",
+        "muscle_display_name": "Rectus femoris (rectus femoris)",
+        "muscle_group_display_name": "Quads (quadriceps femoris)",
+        "muscle_group_id": 9051,
+        "muscle_group_name": "Quads",
+        "muscle_id": 65044,
+        "muscle_name": "Rectus femoris"
+      },
+      {
+        "category_id": 1696,
+        "category_name": "primary",
+        "muscle_display_name": "Gluteus maximus (gluteus maximus)",
+        "muscle_group_display_name": "Glutes (glutei)",
+        "muscle_group_id": 9053,
+        "muscle_group_name": "Glutes",
+        "muscle_id": 65053,
+        "muscle_name": "Gluteus maximus"
+      },
+      {
+        "category_id": 1697,
+        "category_name": "secondary",
+        "muscle_display_name": "Iliocostalis (iliocostalis)",
+        "muscle_group_display_name": "Lower Back (dorsum inferius)",
+        "muscle_group_id": 9044,
+        "muscle_group_name": "Lower Back",
+        "muscle_id": 64999,
+        "muscle_name": "Iliocostalis"
+      }
+    ],
+    "name": "Back Squat",
+    "slug": "back-squat",
+    "stars_count": 0,
+    "updated_at": "2026-04-18T13:18:12.000000Z",
+    "visibility": "public",
+    "visibility_type_id": 1696
+  }
+}

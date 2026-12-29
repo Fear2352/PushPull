@@ -1,0 +1,376 @@
+{
+  "data": {
+    "created_at": "2026-04-18T13:18:12.000000Z",
+    "creator": {
+      "id": 921,
+      "username": "fixture_alice"
+    },
+    "description": "Full Push (Nested) description.",
+    "forked_origin_id": null,
+    "id": 212,
+    "is_forked": false,
+    "is_library": true,
+    "is_starred": false,
+    "latest_commit": {
+      "blocks": [
+        {
+          "block_type": "straight_set",
+          "block_type_id": 1,
+          "children": [],
+          "exercises": [
+            {
+              "exercise": {
+                "created_at": "2026-04-18T13:18:12.000000Z",
+                "creator": {
+                  "id": 921,
+                  "username": "fixture_alice"
+                },
+                "description": "Bench Press description.",
+                "forked_origin_id": null,
+                "id": 1061,
+                "is_forked": false,
+                "is_library": true,
+                "is_starred": false,
+                "muscles": [
+                  {
+                    "category_id": 1696,
+                    "category_name": "primary",
+                    "muscle_display_name": "Middle chest (pectoralis major sternal head)",
+                    "muscle_group_display_name": "Chest (pectoralis)",
+                    "muscle_group_id": 9041,
+                    "muscle_group_name": "Chest",
+                    "muscle_id": 64980,
+                    "muscle_name": "Middle chest"
+                  },
+                  {
+                    "category_id": 1697,
+                    "category_name": "secondary",
+                    "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+                    "muscle_group_display_name": "Triceps (extensores brachii)",
+                    "muscle_group_id": 9047,
+                    "muscle_group_name": "Triceps",
+                    "muscle_id": 65016,
+                    "muscle_name": "Triceps long head"
+                  },
+                  {
+                    "category_id": 1697,
+                    "category_name": "secondary",
+                    "muscle_display_name": "Front delts (deltoideus anterior)",
+                    "muscle_group_display_name": "Shoulders (deltoideus)",
+                    "muscle_group_id": 9045,
+                    "muscle_group_name": "Shoulders",
+                    "muscle_id": 65008,
+                    "muscle_name": "Front delts"
+                  }
+                ],
+                "name": "Bench Press",
+                "slug": "bench-press",
+                "stars_count": 0,
+                "updated_at": "2026-04-18T13:18:12.000000Z",
+                "visibility": "public",
+                "visibility_type_id": 1696
+              },
+              "order_index": 0,
+              "target_rep_range_max": 12,
+              "target_rep_range_min": 8,
+              "uuid": "9d75e0ea-55d1-4db8-bdc3-85487a2d7b62"
+            }
+          ],
+          "order_index": 0,
+          "rest_after_round_seconds": 90,
+          "sets": 3,
+          "uuid": "65be7bf4-621f-487f-a1a4-b6ef4b6452fb"
+        },
+        {
+          "block_type": "Superset",
+          "block_type_id": 2,
+          "children": [
+            {
+              "block_type": "straight_set",
+              "block_type_id": 1,
+              "children": [],
+              "exercises": [
+                {
+                  "exercise": {
+                    "created_at": "2026-04-18T13:18:12.000000Z",
+                    "creator": {
+                      "id": 921,
+                      "username": "fixture_alice"
+                    },
+                    "description": "Overhead Press description.",
+                    "forked_origin_id": null,
+                    "id": 1064,
+                    "is_forked": false,
+                    "is_library": true,
+                    "is_starred": false,
+                    "muscles": [
+                      {
+                        "category_id": 1696,
+                        "category_name": "primary",
+                        "muscle_display_name": "Front delts (deltoideus anterior)",
+                        "muscle_group_display_name": "Shoulders (deltoideus)",
+                        "muscle_group_id": 9045,
+                        "muscle_group_name": "Shoulders",
+                        "muscle_id": 65008,
+                        "muscle_name": "Front delts"
+                      },
+                      {
+                        "category_id": 1697,
+                        "category_name": "secondary",
+                        "muscle_display_name": "Side delts (deltoideus lateralis)",
+                        "muscle_group_display_name": "Shoulders (deltoideus)",
+                        "muscle_group_id": 9045,
+                        "muscle_group_name": "Shoulders",
+                        "muscle_id": 65009,
+                        "muscle_name": "Side delts"
+                      },
+                      {
+                        "category_id": 1697,
+                        "category_name": "secondary",
+                        "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+                        "muscle_group_display_name": "Triceps (extensores brachii)",
+                        "muscle_group_id": 9047,
+                        "muscle_group_name": "Triceps",
+                        "muscle_id": 65016,
+                        "muscle_name": "Triceps long head"
+                      }
+                    ],
+                    "name": "Overhead Press",
+                    "slug": "overhead-press",
+                    "stars_count": 0,
+                    "updated_at": "2026-04-18T13:18:12.000000Z",
+                    "visibility": "public",
+                    "visibility_type_id": 1696
+                  },
+                  "order_index": 0,
+                  "target_rep_range_max": 15,
+                  "target_rep_range_min": 10,
+                  "uuid": "cb78d7ed-df65-4ab9-abe7-8503bc2446b6"
+                }
+              ],
+              "order_index": 0,
+              "rest_after_round_seconds": 0,
+              "sets": 3,
+              "uuid": "e23bdcc6-3cc5-4054-adc0-b23c53d7e4ae"
+            },
+            {
+              "block_type": "straight_set",
+              "block_type_id": 1,
+              "children": [],
+              "exercises": [
+                {
+                  "exercise": {
+                    "created_at": "2026-04-18T13:18:12.000000Z",
+                    "creator": {
+                      "id": 921,
+                      "username": "fixture_alice"
+                    },
+                    "description": "Bench Press description.",
+                    "forked_origin_id": null,
+                    "id": 1061,
+                    "is_forked": false,
+                    "is_library": true,
+                    "is_starred": false,
+                    "muscles": [
+                      {
+                        "category_id": 1696,
+                        "category_name": "primary",
+                        "muscle_display_name": "Middle chest (pectoralis major sternal head)",
+                        "muscle_group_display_name": "Chest (pectoralis)",
+                        "muscle_group_id": 9041,
+                        "muscle_group_name": "Chest",
+                        "muscle_id": 64980,
+                        "muscle_name": "Middle chest"
+                      },
+                      {
+                        "category_id": 1697,
+                        "category_name": "secondary",
+                        "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+                        "muscle_group_display_name": "Triceps (extensores brachii)",
+                        "muscle_group_id": 9047,
+                        "muscle_group_name": "Triceps",
+                        "muscle_id": 65016,
+                        "muscle_name": "Triceps long head"
+                      },
+                      {
+                        "category_id": 1697,
+                        "category_name": "secondary",
+                        "muscle_display_name": "Front delts (deltoideus anterior)",
+                        "muscle_group_display_name": "Shoulders (deltoideus)",
+                        "muscle_group_id": 9045,
+                        "muscle_group_name": "Shoulders",
+                        "muscle_id": 65008,
+                        "muscle_name": "Front delts"
+                      }
+                    ],
+                    "name": "Bench Press",
+                    "slug": "bench-press",
+                    "stars_count": 0,
+                    "updated_at": "2026-04-18T13:18:12.000000Z",
+                    "visibility": "public",
+                    "visibility_type_id": 1696
+                  },
+                  "order_index": 0,
+                  "target_rep_range_max": 15,
+                  "target_rep_range_min": 10,
+                  "uuid": "d27d31a1-c863-4299-89d4-8f04e2689b2e"
+                }
+              ],
+              "order_index": 1,
+              "rest_after_round_seconds": 0,
+              "sets": 3,
+              "uuid": "b1d93ad0-f9a7-4f47-b4cf-00f294d3d03b"
+            }
+          ],
+          "exercises": [],
+          "order_index": 1,
+          "rest_after_round_seconds": 120,
+          "sets": 4,
+          "uuid": "3cf6b437-97b3-4962-b2ef-9748999546ec"
+        },
+        {
+          "block_type": "straight_set",
+          "block_type_id": 1,
+          "children": [],
+          "exercises": [
+            {
+              "exercise": {
+                "created_at": "2026-04-18T13:18:12.000000Z",
+                "creator": {
+                  "id": 921,
+                  "username": "fixture_alice"
+                },
+                "description": "Bench Press description.",
+                "forked_origin_id": null,
+                "id": 1061,
+                "is_forked": false,
+                "is_library": true,
+                "is_starred": false,
+                "muscles": [
+                  {
+                    "category_id": 1696,
+                    "category_name": "primary",
+                    "muscle_display_name": "Middle chest (pectoralis major sternal head)",
+                    "muscle_group_display_name": "Chest (pectoralis)",
+                    "muscle_group_id": 9041,
+                    "muscle_group_name": "Chest",
+                    "muscle_id": 64980,
+                    "muscle_name": "Middle chest"
+                  },
+                  {
+                    "category_id": 1697,
+                    "category_name": "secondary",
+                    "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+                    "muscle_group_display_name": "Triceps (extensores brachii)",
+                    "muscle_group_id": 9047,
+                    "muscle_group_name": "Triceps",
+                    "muscle_id": 65016,
+                    "muscle_name": "Triceps long head"
+                  },
+                  {
+                    "category_id": 1697,
+                    "category_name": "secondary",
+                    "muscle_display_name": "Front delts (deltoideus anterior)",
+                    "muscle_group_display_name": "Shoulders (deltoideus)",
+                    "muscle_group_id": 9045,
+                    "muscle_group_name": "Shoulders",
+                    "muscle_id": 65008,
+                    "muscle_name": "Front delts"
+                  }
+                ],
+                "name": "Bench Press",
+                "slug": "bench-press",
+                "stars_count": 0,
+                "updated_at": "2026-04-18T13:18:12.000000Z",
+                "visibility": "public",
+                "visibility_type_id": 1696
+              },
+              "order_index": 0,
+              "target_rep_range_max": 10,
+              "target_rep_range_min": 6,
+              "uuid": "52e4fa3d-fb77-4682-90c2-fe2b97efdaf4"
+            },
+            {
+              "exercise": {
+                "created_at": "2026-04-18T13:18:12.000000Z",
+                "creator": {
+                  "id": 921,
+                  "username": "fixture_alice"
+                },
+                "description": "Overhead Press description.",
+                "forked_origin_id": null,
+                "id": 1064,
+                "is_forked": false,
+                "is_library": true,
+                "is_starred": false,
+                "muscles": [
+                  {
+                    "category_id": 1696,
+                    "category_name": "primary",
+                    "muscle_display_name": "Front delts (deltoideus anterior)",
+                    "muscle_group_display_name": "Shoulders (deltoideus)",
+                    "muscle_group_id": 9045,
+                    "muscle_group_name": "Shoulders",
+                    "muscle_id": 65008,
+                    "muscle_name": "Front delts"
+                  },
+                  {
+                    "category_id": 1697,
+                    "category_name": "secondary",
+                    "muscle_display_name": "Side delts (deltoideus lateralis)",
+                    "muscle_group_display_name": "Shoulders (deltoideus)",
+                    "muscle_group_id": 9045,
+                    "muscle_group_name": "Shoulders",
+                    "muscle_id": 65009,
+                    "muscle_name": "Side delts"
+                  },
+                  {
+                    "category_id": 1697,
+                    "category_name": "secondary",
+                    "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+                    "muscle_group_display_name": "Triceps (extensores brachii)",
+                    "muscle_group_id": 9047,
+                    "muscle_group_name": "Triceps",
+                    "muscle_id": 65016,
+                    "muscle_name": "Triceps long head"
+                  }
+                ],
+                "name": "Overhead Press",
+                "slug": "overhead-press",
+                "stars_count": 0,
+                "updated_at": "2026-04-18T13:18:12.000000Z",
+                "visibility": "public",
+                "visibility_type_id": 1696
+              },
+              "order_index": 1,
+              "target_rep_range_max": 10,
+              "target_rep_range_min": 6,
+              "uuid": "b4d584da-9c41-4752-aff7-01b1b60a0cc4"
+            }
+          ],
+          "order_index": 2,
+          "rest_after_round_seconds": 90,
+          "sets": 3,
+          "uuid": "7889799f-32e2-4ade-b453-c150594f4761"
+        }
+      ],
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "hash": "89982f829251f75e48b356aaf6f430218f5bb8470a4658411308a5ae5c64b11c",
+      "id": 168,
+      "merge_parent_commit_id": null,
+      "message": "Increase superset sets message.",
+      "name": "Increase superset sets",
+      "parent_commit_id": 167
+    },
+    "name": "Full Push (Nested)",
+    "slug": "full-push-nested",
+    "stars_count": 0,
+    "updated_at": "2026-04-18T13:18:12.000000Z",
+    "visibility": "public",
+    "visibility_type_id": 1696
+  }
+}

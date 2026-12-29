@@ -1,0 +1,1614 @@
+{
+  "data": [
+    {
+      "display_name": "Upper chest (pectoralis major clavicular head)",
+      "id": 64979,
+      "latin_name": "pectoralis major clavicular head",
+      "muscle_group": {
+        "display_name": "Chest (pectoralis)",
+        "id": 9041,
+        "name": "Chest",
+        "svg_region_id": "chest"
+      },
+      "muscle_group_id": 9041,
+      "name": "Upper chest",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Middle chest (pectoralis major sternal head)",
+      "id": 64980,
+      "latin_name": "pectoralis major sternal head",
+      "muscle_group": {
+        "display_name": "Chest (pectoralis)",
+        "id": 9041,
+        "name": "Chest",
+        "svg_region_id": "chest"
+      },
+      "muscle_group_id": 9041,
+      "name": "Middle chest",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Lower chest (pectoralis major costal head)",
+      "id": 64981,
+      "latin_name": "pectoralis major costal head",
+      "muscle_group": {
+        "display_name": "Chest (pectoralis)",
+        "id": 9041,
+        "name": "Chest",
+        "svg_region_id": "chest"
+      },
+      "muscle_group_id": 9041,
+      "name": "Lower chest",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Pec minor (pectoralis minor)",
+      "id": 64982,
+      "latin_name": "pectoralis minor",
+      "muscle_group": {
+        "display_name": "Chest (pectoralis)",
+        "id": 9041,
+        "name": "Chest",
+        "svg_region_id": "chest"
+      },
+      "muscle_group_id": 9041,
+      "name": "Pec minor",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Serratus anterior (serratus anterior)",
+      "id": 64983,
+      "latin_name": "serratus anterior",
+      "muscle_group": {
+        "display_name": "Chest (pectoralis)",
+        "id": 9041,
+        "name": "Chest",
+        "svg_region_id": "chest"
+      },
+      "muscle_group_id": 9041,
+      "name": "Serratus anterior",
+      "sort_order": 4
+    },
+    {
+      "display_name": "Subclavius (subclavius)",
+      "id": 64984,
+      "latin_name": "subclavius",
+      "muscle_group": {
+        "display_name": "Chest (pectoralis)",
+        "id": 9041,
+        "name": "Chest",
+        "svg_region_id": "chest"
+      },
+      "muscle_group_id": 9041,
+      "name": "Subclavius",
+      "sort_order": 5
+    },
+    {
+      "display_name": "Upper traps (trapezius superior)",
+      "id": 64985,
+      "latin_name": "trapezius superior",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Upper traps",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Middle traps (trapezius medius)",
+      "id": 64986,
+      "latin_name": "trapezius medius",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Middle traps",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Lower traps (trapezius inferior)",
+      "id": 64987,
+      "latin_name": "trapezius inferior",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Lower traps",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Rhomboid major (rhomboideus major)",
+      "id": 64988,
+      "latin_name": "rhomboideus major",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Rhomboid major",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Rhomboid minor (rhomboideus minor)",
+      "id": 64989,
+      "latin_name": "rhomboideus minor",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Rhomboid minor",
+      "sort_order": 4
+    },
+    {
+      "display_name": "Levator scapulae (levator scapulae)",
+      "id": 64990,
+      "latin_name": "levator scapulae",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Levator scapulae",
+      "sort_order": 5
+    },
+    {
+      "display_name": "Teres major (teres major)",
+      "id": 64991,
+      "latin_name": "teres major",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Teres major",
+      "sort_order": 6
+    },
+    {
+      "display_name": "Teres minor (teres minor)",
+      "id": 64992,
+      "latin_name": "teres minor",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Teres minor",
+      "sort_order": 7
+    },
+    {
+      "display_name": "Infraspinatus (infraspinatus)",
+      "id": 64993,
+      "latin_name": "infraspinatus",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Infraspinatus",
+      "sort_order": 8
+    },
+    {
+      "display_name": "Supraspinatus (supraspinatus)",
+      "id": 64994,
+      "latin_name": "supraspinatus",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Supraspinatus",
+      "sort_order": 9
+    },
+    {
+      "display_name": "Subscapularis (subscapularis)",
+      "id": 64995,
+      "latin_name": "subscapularis",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Subscapularis",
+      "sort_order": 10
+    },
+    {
+      "display_name": "Serratus posterior superior (serratus posterior superior)",
+      "id": 64996,
+      "latin_name": "serratus posterior superior",
+      "muscle_group": {
+        "display_name": "Upper Back (dorsum superius)",
+        "id": 9042,
+        "name": "Upper Back",
+        "svg_region_id": "upper_back"
+      },
+      "muscle_group_id": 9042,
+      "name": "Serratus posterior superior",
+      "sort_order": 11
+    },
+    {
+      "display_name": "Latissimus dorsi (latissimus dorsi)",
+      "id": 64997,
+      "latin_name": "latissimus dorsi",
+      "muscle_group": {
+        "display_name": "Lats (latissimus)",
+        "id": 9043,
+        "name": "Lats",
+        "svg_region_id": "lats"
+      },
+      "muscle_group_id": 9043,
+      "name": "Latissimus dorsi",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Thoracolumbar fascia (fascia thoracolumbalis)",
+      "id": 64998,
+      "latin_name": "fascia thoracolumbalis",
+      "muscle_group": {
+        "display_name": "Lats (latissimus)",
+        "id": 9043,
+        "name": "Lats",
+        "svg_region_id": "lats"
+      },
+      "muscle_group_id": 9043,
+      "name": "Thoracolumbar fascia",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Iliocostalis (iliocostalis)",
+      "id": 64999,
+      "latin_name": "iliocostalis",
+      "muscle_group": {
+        "display_name": "Lower Back (dorsum inferius)",
+        "id": 9044,
+        "name": "Lower Back",
+        "svg_region_id": "lower_back"
+      },
+      "muscle_group_id": 9044,
+      "name": "Iliocostalis",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Longissimus (longissimus)",
+      "id": 65000,
+      "latin_name": "longissimus",
+      "muscle_group": {
+        "display_name": "Lower Back (dorsum inferius)",
+        "id": 9044,
+        "name": "Lower Back",
+        "svg_region_id": "lower_back"
+      },
+      "muscle_group_id": 9044,
+      "name": "Longissimus",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Spinalis (spinalis)",
+      "id": 65001,
+      "latin_name": "spinalis",
+      "muscle_group": {
+        "display_name": "Lower Back (dorsum inferius)",
+        "id": 9044,
+        "name": "Lower Back",
+        "svg_region_id": "lower_back"
+      },
+      "muscle_group_id": 9044,
+      "name": "Spinalis",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Multifidus (multifidi)",
+      "id": 65002,
+      "latin_name": "multifidi",
+      "muscle_group": {
+        "display_name": "Lower Back (dorsum inferius)",
+        "id": 9044,
+        "name": "Lower Back",
+        "svg_region_id": "lower_back"
+      },
+      "muscle_group_id": 9044,
+      "name": "Multifidus",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Quadratus lumborum (quadratus lumborum)",
+      "id": 65003,
+      "latin_name": "quadratus lumborum",
+      "muscle_group": {
+        "display_name": "Lower Back (dorsum inferius)",
+        "id": 9044,
+        "name": "Lower Back",
+        "svg_region_id": "lower_back"
+      },
+      "muscle_group_id": 9044,
+      "name": "Quadratus lumborum",
+      "sort_order": 4
+    },
+    {
+      "display_name": "Serratus posterior inferior (serratus posterior inferior)",
+      "id": 65004,
+      "latin_name": "serratus posterior inferior",
+      "muscle_group": {
+        "display_name": "Lower Back (dorsum inferius)",
+        "id": 9044,
+        "name": "Lower Back",
+        "svg_region_id": "lower_back"
+      },
+      "muscle_group_id": 9044,
+      "name": "Serratus posterior inferior",
+      "sort_order": 5
+    },
+    {
+      "display_name": "Interspinales (interspinales)",
+      "id": 65005,
+      "latin_name": "interspinales",
+      "muscle_group": {
+        "display_name": "Lower Back (dorsum inferius)",
+        "id": 9044,
+        "name": "Lower Back",
+        "svg_region_id": "lower_back"
+      },
+      "muscle_group_id": 9044,
+      "name": "Interspinales",
+      "sort_order": 6
+    },
+    {
+      "display_name": "Intertransversarii (intertransversarii)",
+      "id": 65006,
+      "latin_name": "intertransversarii",
+      "muscle_group": {
+        "display_name": "Lower Back (dorsum inferius)",
+        "id": 9044,
+        "name": "Lower Back",
+        "svg_region_id": "lower_back"
+      },
+      "muscle_group_id": 9044,
+      "name": "Intertransversarii",
+      "sort_order": 7
+    },
+    {
+      "display_name": "Rotatores (rotatores)",
+      "id": 65007,
+      "latin_name": "rotatores",
+      "muscle_group": {
+        "display_name": "Lower Back (dorsum inferius)",
+        "id": 9044,
+        "name": "Lower Back",
+        "svg_region_id": "lower_back"
+      },
+      "muscle_group_id": 9044,
+      "name": "Rotatores",
+      "sort_order": 8
+    },
+    {
+      "display_name": "Front delts (deltoideus anterior)",
+      "id": 65008,
+      "latin_name": "deltoideus anterior",
+      "muscle_group": {
+        "display_name": "Shoulders (deltoideus)",
+        "id": 9045,
+        "name": "Shoulders",
+        "svg_region_id": "shoulders"
+      },
+      "muscle_group_id": 9045,
+      "name": "Front delts",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Side delts (deltoideus lateralis)",
+      "id": 65009,
+      "latin_name": "deltoideus lateralis",
+      "muscle_group": {
+        "display_name": "Shoulders (deltoideus)",
+        "id": 9045,
+        "name": "Shoulders",
+        "svg_region_id": "shoulders"
+      },
+      "muscle_group_id": 9045,
+      "name": "Side delts",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Rear delts (deltoideus posterior)",
+      "id": 65010,
+      "latin_name": "deltoideus posterior",
+      "muscle_group": {
+        "display_name": "Shoulders (deltoideus)",
+        "id": 9045,
+        "name": "Shoulders",
+        "svg_region_id": "shoulders"
+      },
+      "muscle_group_id": 9045,
+      "name": "Rear delts",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Coracobrachialis (coracobrachialis)",
+      "id": 65011,
+      "latin_name": "coracobrachialis",
+      "muscle_group": {
+        "display_name": "Shoulders (deltoideus)",
+        "id": 9045,
+        "name": "Shoulders",
+        "svg_region_id": "shoulders"
+      },
+      "muscle_group_id": 9045,
+      "name": "Coracobrachialis",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Biceps long head (biceps brachii caput longum)",
+      "id": 65012,
+      "latin_name": "biceps brachii caput longum",
+      "muscle_group": {
+        "display_name": "Biceps (flexores brachii)",
+        "id": 9046,
+        "name": "Biceps",
+        "svg_region_id": "biceps"
+      },
+      "muscle_group_id": 9046,
+      "name": "Biceps long head",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Biceps short head (biceps brachii caput breve)",
+      "id": 65013,
+      "latin_name": "biceps brachii caput breve",
+      "muscle_group": {
+        "display_name": "Biceps (flexores brachii)",
+        "id": 9046,
+        "name": "Biceps",
+        "svg_region_id": "biceps"
+      },
+      "muscle_group_id": 9046,
+      "name": "Biceps short head",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Brachialis (brachialis)",
+      "id": 65014,
+      "latin_name": "brachialis",
+      "muscle_group": {
+        "display_name": "Biceps (flexores brachii)",
+        "id": 9046,
+        "name": "Biceps",
+        "svg_region_id": "biceps"
+      },
+      "muscle_group_id": 9046,
+      "name": "Brachialis",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Brachioradialis (brachioradialis)",
+      "id": 65015,
+      "latin_name": "brachioradialis",
+      "muscle_group": {
+        "display_name": "Biceps (flexores brachii)",
+        "id": 9046,
+        "name": "Biceps",
+        "svg_region_id": "biceps"
+      },
+      "muscle_group_id": 9046,
+      "name": "Brachioradialis",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Triceps long head (triceps brachii caput longum)",
+      "id": 65016,
+      "latin_name": "triceps brachii caput longum",
+      "muscle_group": {
+        "display_name": "Triceps (extensores brachii)",
+        "id": 9047,
+        "name": "Triceps",
+        "svg_region_id": "triceps"
+      },
+      "muscle_group_id": 9047,
+      "name": "Triceps long head",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Triceps lateral head (triceps brachii caput laterale)",
+      "id": 65017,
+      "latin_name": "triceps brachii caput laterale",
+      "muscle_group": {
+        "display_name": "Triceps (extensores brachii)",
+        "id": 9047,
+        "name": "Triceps",
+        "svg_region_id": "triceps"
+      },
+      "muscle_group_id": 9047,
+      "name": "Triceps lateral head",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Triceps medial head (triceps brachii caput mediale)",
+      "id": 65018,
+      "latin_name": "triceps brachii caput mediale",
+      "muscle_group": {
+        "display_name": "Triceps (extensores brachii)",
+        "id": 9047,
+        "name": "Triceps",
+        "svg_region_id": "triceps"
+      },
+      "muscle_group_id": 9047,
+      "name": "Triceps medial head",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Anconeus (anconeus)",
+      "id": 65019,
+      "latin_name": "anconeus",
+      "muscle_group": {
+        "display_name": "Triceps (extensores brachii)",
+        "id": 9047,
+        "name": "Triceps",
+        "svg_region_id": "triceps"
+      },
+      "muscle_group_id": 9047,
+      "name": "Anconeus",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Pronator teres (pronator teres)",
+      "id": 65020,
+      "latin_name": "pronator teres",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Pronator teres",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Flexor carpi radialis (flexor carpi radialis)",
+      "id": 65021,
+      "latin_name": "flexor carpi radialis",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Flexor carpi radialis",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Palmaris longus (palmaris longus)",
+      "id": 65022,
+      "latin_name": "palmaris longus",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Palmaris longus",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Flexor carpi ulnaris (flexor carpi ulnaris)",
+      "id": 65023,
+      "latin_name": "flexor carpi ulnaris",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Flexor carpi ulnaris",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Flexor digitorum superficialis (flexor digitorum superficialis)",
+      "id": 65024,
+      "latin_name": "flexor digitorum superficialis",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Flexor digitorum superficialis",
+      "sort_order": 4
+    },
+    {
+      "display_name": "Flexor digitorum profundus (flexor digitorum profundus)",
+      "id": 65025,
+      "latin_name": "flexor digitorum profundus",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Flexor digitorum profundus",
+      "sort_order": 5
+    },
+    {
+      "display_name": "Flexor pollicis longus (flexor pollicis longus)",
+      "id": 65026,
+      "latin_name": "flexor pollicis longus",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Flexor pollicis longus",
+      "sort_order": 6
+    },
+    {
+      "display_name": "Pronator quadratus (pronator quadratus)",
+      "id": 65027,
+      "latin_name": "pronator quadratus",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Pronator quadratus",
+      "sort_order": 7
+    },
+    {
+      "display_name": "Extensor carpi radialis longus (extensor carpi radialis longus)",
+      "id": 65028,
+      "latin_name": "extensor carpi radialis longus",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Extensor carpi radialis longus",
+      "sort_order": 8
+    },
+    {
+      "display_name": "Extensor carpi radialis brevis (extensor carpi radialis brevis)",
+      "id": 65029,
+      "latin_name": "extensor carpi radialis brevis",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Extensor carpi radialis brevis",
+      "sort_order": 9
+    },
+    {
+      "display_name": "Extensor digitorum (extensor digitorum)",
+      "id": 65030,
+      "latin_name": "extensor digitorum",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Extensor digitorum",
+      "sort_order": 10
+    },
+    {
+      "display_name": "Extensor digiti minimi (extensor digiti minimi)",
+      "id": 65031,
+      "latin_name": "extensor digiti minimi",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Extensor digiti minimi",
+      "sort_order": 11
+    },
+    {
+      "display_name": "Extensor carpi ulnaris (extensor carpi ulnaris)",
+      "id": 65032,
+      "latin_name": "extensor carpi ulnaris",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Extensor carpi ulnaris",
+      "sort_order": 12
+    },
+    {
+      "display_name": "Supinator (supinator)",
+      "id": 65033,
+      "latin_name": "supinator",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Supinator",
+      "sort_order": 13
+    },
+    {
+      "display_name": "Abductor pollicis longus (abductor pollicis longus)",
+      "id": 65034,
+      "latin_name": "abductor pollicis longus",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Abductor pollicis longus",
+      "sort_order": 14
+    },
+    {
+      "display_name": "Extensor pollicis brevis (extensor pollicis brevis)",
+      "id": 65035,
+      "latin_name": "extensor pollicis brevis",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Extensor pollicis brevis",
+      "sort_order": 15
+    },
+    {
+      "display_name": "Extensor pollicis longus (extensor pollicis longus)",
+      "id": 65036,
+      "latin_name": "extensor pollicis longus",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Extensor pollicis longus",
+      "sort_order": 16
+    },
+    {
+      "display_name": "Extensor indicis (extensor indicis)",
+      "id": 65037,
+      "latin_name": "extensor indicis",
+      "muscle_group": {
+        "display_name": "Forearms (antebrachium)",
+        "id": 9048,
+        "name": "Forearms",
+        "svg_region_id": "forearms"
+      },
+      "muscle_group_id": 9048,
+      "name": "Extensor indicis",
+      "sort_order": 17
+    },
+    {
+      "display_name": "Upper rectus abdominis (rectus abdominis superior)",
+      "id": 65038,
+      "latin_name": "rectus abdominis superior",
+      "muscle_group": {
+        "display_name": "Abs (abdominis anterior)",
+        "id": 9049,
+        "name": "Abs",
+        "svg_region_id": "abs"
+      },
+      "muscle_group_id": 9049,
+      "name": "Upper rectus abdominis",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Lower rectus abdominis (rectus abdominis inferior)",
+      "id": 65039,
+      "latin_name": "rectus abdominis inferior",
+      "muscle_group": {
+        "display_name": "Abs (abdominis anterior)",
+        "id": 9049,
+        "name": "Abs",
+        "svg_region_id": "abs"
+      },
+      "muscle_group_id": 9049,
+      "name": "Lower rectus abdominis",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Transverse abdominis (transversus abdominis)",
+      "id": 65040,
+      "latin_name": "transversus abdominis",
+      "muscle_group": {
+        "display_name": "Abs (abdominis anterior)",
+        "id": 9049,
+        "name": "Abs",
+        "svg_region_id": "abs"
+      },
+      "muscle_group_id": 9049,
+      "name": "Transverse abdominis",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Pyramidalis (pyramidalis)",
+      "id": 65041,
+      "latin_name": "pyramidalis",
+      "muscle_group": {
+        "display_name": "Abs (abdominis anterior)",
+        "id": 9049,
+        "name": "Abs",
+        "svg_region_id": "abs"
+      },
+      "muscle_group_id": 9049,
+      "name": "Pyramidalis",
+      "sort_order": 3
+    },
+    {
+      "display_name": "External obliques (obliquus externus abdominis)",
+      "id": 65042,
+      "latin_name": "obliquus externus abdominis",
+      "muscle_group": {
+        "display_name": "Obliques (obliqui abdominis)",
+        "id": 9050,
+        "name": "Obliques",
+        "svg_region_id": "obliques"
+      },
+      "muscle_group_id": 9050,
+      "name": "External obliques",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Internal obliques (obliquus internus abdominis)",
+      "id": 65043,
+      "latin_name": "obliquus internus abdominis",
+      "muscle_group": {
+        "display_name": "Obliques (obliqui abdominis)",
+        "id": 9050,
+        "name": "Obliques",
+        "svg_region_id": "obliques"
+      },
+      "muscle_group_id": 9050,
+      "name": "Internal obliques",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Rectus femoris (rectus femoris)",
+      "id": 65044,
+      "latin_name": "rectus femoris",
+      "muscle_group": {
+        "display_name": "Quads (quadriceps femoris)",
+        "id": 9051,
+        "name": "Quads",
+        "svg_region_id": "quads"
+      },
+      "muscle_group_id": 9051,
+      "name": "Rectus femoris",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Vastus lateralis (vastus lateralis)",
+      "id": 65045,
+      "latin_name": "vastus lateralis",
+      "muscle_group": {
+        "display_name": "Quads (quadriceps femoris)",
+        "id": 9051,
+        "name": "Quads",
+        "svg_region_id": "quads"
+      },
+      "muscle_group_id": 9051,
+      "name": "Vastus lateralis",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Vastus medialis (vastus medialis)",
+      "id": 65046,
+      "latin_name": "vastus medialis",
+      "muscle_group": {
+        "display_name": "Quads (quadriceps femoris)",
+        "id": 9051,
+        "name": "Quads",
+        "svg_region_id": "quads"
+      },
+      "muscle_group_id": 9051,
+      "name": "Vastus medialis",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Vastus intermedius (vastus intermedius)",
+      "id": 65047,
+      "latin_name": "vastus intermedius",
+      "muscle_group": {
+        "display_name": "Quads (quadriceps femoris)",
+        "id": 9051,
+        "name": "Quads",
+        "svg_region_id": "quads"
+      },
+      "muscle_group_id": 9051,
+      "name": "Vastus intermedius",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Articularis genus (articularis genus)",
+      "id": 65048,
+      "latin_name": "articularis genus",
+      "muscle_group": {
+        "display_name": "Quads (quadriceps femoris)",
+        "id": 9051,
+        "name": "Quads",
+        "svg_region_id": "quads"
+      },
+      "muscle_group_id": 9051,
+      "name": "Articularis genus",
+      "sort_order": 4
+    },
+    {
+      "display_name": "Biceps femoris long head (biceps femoris caput longum)",
+      "id": 65049,
+      "latin_name": "biceps femoris caput longum",
+      "muscle_group": {
+        "display_name": "Hamstrings (ischiocrurales)",
+        "id": 9052,
+        "name": "Hamstrings",
+        "svg_region_id": "hamstrings"
+      },
+      "muscle_group_id": 9052,
+      "name": "Biceps femoris long head",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Biceps femoris short head (biceps femoris caput breve)",
+      "id": 65050,
+      "latin_name": "biceps femoris caput breve",
+      "muscle_group": {
+        "display_name": "Hamstrings (ischiocrurales)",
+        "id": 9052,
+        "name": "Hamstrings",
+        "svg_region_id": "hamstrings"
+      },
+      "muscle_group_id": 9052,
+      "name": "Biceps femoris short head",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Semitendinosus (semitendinosus)",
+      "id": 65051,
+      "latin_name": "semitendinosus",
+      "muscle_group": {
+        "display_name": "Hamstrings (ischiocrurales)",
+        "id": 9052,
+        "name": "Hamstrings",
+        "svg_region_id": "hamstrings"
+      },
+      "muscle_group_id": 9052,
+      "name": "Semitendinosus",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Semimembranosus (semimembranosus)",
+      "id": 65052,
+      "latin_name": "semimembranosus",
+      "muscle_group": {
+        "display_name": "Hamstrings (ischiocrurales)",
+        "id": 9052,
+        "name": "Hamstrings",
+        "svg_region_id": "hamstrings"
+      },
+      "muscle_group_id": 9052,
+      "name": "Semimembranosus",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Gluteus maximus (gluteus maximus)",
+      "id": 65053,
+      "latin_name": "gluteus maximus",
+      "muscle_group": {
+        "display_name": "Glutes (glutei)",
+        "id": 9053,
+        "name": "Glutes",
+        "svg_region_id": "glutes"
+      },
+      "muscle_group_id": 9053,
+      "name": "Gluteus maximus",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Gluteus medius (gluteus medius)",
+      "id": 65054,
+      "latin_name": "gluteus medius",
+      "muscle_group": {
+        "display_name": "Glutes (glutei)",
+        "id": 9053,
+        "name": "Glutes",
+        "svg_region_id": "glutes"
+      },
+      "muscle_group_id": 9053,
+      "name": "Gluteus medius",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Gluteus minimus (gluteus minimus)",
+      "id": 65055,
+      "latin_name": "gluteus minimus",
+      "muscle_group": {
+        "display_name": "Glutes (glutei)",
+        "id": 9053,
+        "name": "Glutes",
+        "svg_region_id": "glutes"
+      },
+      "muscle_group_id": 9053,
+      "name": "Gluteus minimus",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Tensor fasciae latae (tensor fasciae latae)",
+      "id": 65056,
+      "latin_name": "tensor fasciae latae",
+      "muscle_group": {
+        "display_name": "Glutes (glutei)",
+        "id": 9053,
+        "name": "Glutes",
+        "svg_region_id": "glutes"
+      },
+      "muscle_group_id": 9053,
+      "name": "Tensor fasciae latae",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Piriformis (piriformis)",
+      "id": 65057,
+      "latin_name": "piriformis",
+      "muscle_group": {
+        "display_name": "Glutes (glutei)",
+        "id": 9053,
+        "name": "Glutes",
+        "svg_region_id": "glutes"
+      },
+      "muscle_group_id": 9053,
+      "name": "Piriformis",
+      "sort_order": 4
+    },
+    {
+      "display_name": "Obturator internus (obturator internus)",
+      "id": 65058,
+      "latin_name": "obturator internus",
+      "muscle_group": {
+        "display_name": "Glutes (glutei)",
+        "id": 9053,
+        "name": "Glutes",
+        "svg_region_id": "glutes"
+      },
+      "muscle_group_id": 9053,
+      "name": "Obturator internus",
+      "sort_order": 5
+    },
+    {
+      "display_name": "Obturator externus (obturator externus)",
+      "id": 65059,
+      "latin_name": "obturator externus",
+      "muscle_group": {
+        "display_name": "Glutes (glutei)",
+        "id": 9053,
+        "name": "Glutes",
+        "svg_region_id": "glutes"
+      },
+      "muscle_group_id": 9053,
+      "name": "Obturator externus",
+      "sort_order": 6
+    },
+    {
+      "display_name": "Gemellus superior (gemellus superior)",
+      "id": 65060,
+      "latin_name": "gemellus superior",
+      "muscle_group": {
+        "display_name": "Glutes (glutei)",
+        "id": 9053,
+        "name": "Glutes",
+        "svg_region_id": "glutes"
+      },
+      "muscle_group_id": 9053,
+      "name": "Gemellus superior",
+      "sort_order": 7
+    },
+    {
+      "display_name": "Gemellus inferior (gemellus inferior)",
+      "id": 65061,
+      "latin_name": "gemellus inferior",
+      "muscle_group": {
+        "display_name": "Glutes (glutei)",
+        "id": 9053,
+        "name": "Glutes",
+        "svg_region_id": "glutes"
+      },
+      "muscle_group_id": 9053,
+      "name": "Gemellus inferior",
+      "sort_order": 8
+    },
+    {
+      "display_name": "Quadratus femoris (quadratus femoris)",
+      "id": 65062,
+      "latin_name": "quadratus femoris",
+      "muscle_group": {
+        "display_name": "Glutes (glutei)",
+        "id": 9053,
+        "name": "Glutes",
+        "svg_region_id": "glutes"
+      },
+      "muscle_group_id": 9053,
+      "name": "Quadratus femoris",
+      "sort_order": 9
+    },
+    {
+      "display_name": "Adductor magnus (adductor magnus)",
+      "id": 65063,
+      "latin_name": "adductor magnus",
+      "muscle_group": {
+        "display_name": "Adductors (adductores)",
+        "id": 9054,
+        "name": "Adductors",
+        "svg_region_id": "adductors"
+      },
+      "muscle_group_id": 9054,
+      "name": "Adductor magnus",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Adductor longus (adductor longus)",
+      "id": 65064,
+      "latin_name": "adductor longus",
+      "muscle_group": {
+        "display_name": "Adductors (adductores)",
+        "id": 9054,
+        "name": "Adductors",
+        "svg_region_id": "adductors"
+      },
+      "muscle_group_id": 9054,
+      "name": "Adductor longus",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Adductor brevis (adductor brevis)",
+      "id": 65065,
+      "latin_name": "adductor brevis",
+      "muscle_group": {
+        "display_name": "Adductors (adductores)",
+        "id": 9054,
+        "name": "Adductors",
+        "svg_region_id": "adductors"
+      },
+      "muscle_group_id": 9054,
+      "name": "Adductor brevis",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Gracilis (gracilis)",
+      "id": 65066,
+      "latin_name": "gracilis",
+      "muscle_group": {
+        "display_name": "Adductors (adductores)",
+        "id": 9054,
+        "name": "Adductors",
+        "svg_region_id": "adductors"
+      },
+      "muscle_group_id": 9054,
+      "name": "Gracilis",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Pectineus (pectineus)",
+      "id": 65067,
+      "latin_name": "pectineus",
+      "muscle_group": {
+        "display_name": "Adductors (adductores)",
+        "id": 9054,
+        "name": "Adductors",
+        "svg_region_id": "adductors"
+      },
+      "muscle_group_id": 9054,
+      "name": "Pectineus",
+      "sort_order": 4
+    },
+    {
+      "display_name": "Sartorius (sartorius)",
+      "id": 65068,
+      "latin_name": "sartorius",
+      "muscle_group": {
+        "display_name": "Adductors (adductores)",
+        "id": 9054,
+        "name": "Adductors",
+        "svg_region_id": "adductors"
+      },
+      "muscle_group_id": 9054,
+      "name": "Sartorius",
+      "sort_order": 5
+    },
+    {
+      "display_name": "Iliacus (iliacus)",
+      "id": 65069,
+      "latin_name": "iliacus",
+      "muscle_group": {
+        "display_name": "Adductors (adductores)",
+        "id": 9054,
+        "name": "Adductors",
+        "svg_region_id": "adductors"
+      },
+      "muscle_group_id": 9054,
+      "name": "Iliacus",
+      "sort_order": 6
+    },
+    {
+      "display_name": "Psoas major (psoas major)",
+      "id": 65070,
+      "latin_name": "psoas major",
+      "muscle_group": {
+        "display_name": "Adductors (adductores)",
+        "id": 9054,
+        "name": "Adductors",
+        "svg_region_id": "adductors"
+      },
+      "muscle_group_id": 9054,
+      "name": "Psoas major",
+      "sort_order": 7
+    },
+    {
+      "display_name": "Psoas minor (psoas minor)",
+      "id": 65071,
+      "latin_name": "psoas minor",
+      "muscle_group": {
+        "display_name": "Adductors (adductores)",
+        "id": 9054,
+        "name": "Adductors",
+        "svg_region_id": "adductors"
+      },
+      "muscle_group_id": 9054,
+      "name": "Psoas minor",
+      "sort_order": 8
+    },
+    {
+      "display_name": "Gastrocnemius medial head (gastrocnemius caput mediale)",
+      "id": 65072,
+      "latin_name": "gastrocnemius caput mediale",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Gastrocnemius medial head",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Gastrocnemius lateral head (gastrocnemius caput laterale)",
+      "id": 65073,
+      "latin_name": "gastrocnemius caput laterale",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Gastrocnemius lateral head",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Soleus (soleus)",
+      "id": 65074,
+      "latin_name": "soleus",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Soleus",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Plantaris (plantaris)",
+      "id": 65075,
+      "latin_name": "plantaris",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Plantaris",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Tibialis anterior (tibialis anterior)",
+      "id": 65076,
+      "latin_name": "tibialis anterior",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Tibialis anterior",
+      "sort_order": 4
+    },
+    {
+      "display_name": "Tibialis posterior (tibialis posterior)",
+      "id": 65077,
+      "latin_name": "tibialis posterior",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Tibialis posterior",
+      "sort_order": 5
+    },
+    {
+      "display_name": "Peroneus longus (peroneus longus)",
+      "id": 65078,
+      "latin_name": "peroneus longus",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Peroneus longus",
+      "sort_order": 6
+    },
+    {
+      "display_name": "Peroneus brevis (peroneus brevis)",
+      "id": 65079,
+      "latin_name": "peroneus brevis",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Peroneus brevis",
+      "sort_order": 7
+    },
+    {
+      "display_name": "Flexor hallucis longus (flexor hallucis longus)",
+      "id": 65080,
+      "latin_name": "flexor hallucis longus",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Flexor hallucis longus",
+      "sort_order": 8
+    },
+    {
+      "display_name": "Flexor digitorum longus (flexor digitorum longus)",
+      "id": 65081,
+      "latin_name": "flexor digitorum longus",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Flexor digitorum longus",
+      "sort_order": 9
+    },
+    {
+      "display_name": "Extensor hallucis longus (extensor hallucis longus)",
+      "id": 65082,
+      "latin_name": "extensor hallucis longus",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Extensor hallucis longus",
+      "sort_order": 10
+    },
+    {
+      "display_name": "Extensor digitorum longus (extensor digitorum longus)",
+      "id": 65083,
+      "latin_name": "extensor digitorum longus",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Extensor digitorum longus",
+      "sort_order": 11
+    },
+    {
+      "display_name": "Popliteus (popliteus)",
+      "id": 65084,
+      "latin_name": "popliteus",
+      "muscle_group": {
+        "display_name": "Calves (surae)",
+        "id": 9055,
+        "name": "Calves",
+        "svg_region_id": "calves"
+      },
+      "muscle_group_id": 9055,
+      "name": "Popliteus",
+      "sort_order": 12
+    },
+    {
+      "display_name": "Sternocleidomastoid (sternocleidomastoideus)",
+      "id": 65085,
+      "latin_name": "sternocleidomastoideus",
+      "muscle_group": {
+        "display_name": "Neck (cervix)",
+        "id": 9056,
+        "name": "Neck",
+        "svg_region_id": "neck"
+      },
+      "muscle_group_id": 9056,
+      "name": "Sternocleidomastoid",
+      "sort_order": 0
+    },
+    {
+      "display_name": "Splenius capitis (splenius capitis)",
+      "id": 65086,
+      "latin_name": "splenius capitis",
+      "muscle_group": {
+        "display_name": "Neck (cervix)",
+        "id": 9056,
+        "name": "Neck",
+        "svg_region_id": "neck"
+      },
+      "muscle_group_id": 9056,
+      "name": "Splenius capitis",
+      "sort_order": 1
+    },
+    {
+      "display_name": "Splenius cervicis (splenius cervicis)",
+      "id": 65087,
+      "latin_name": "splenius cervicis",
+      "muscle_group": {
+        "display_name": "Neck (cervix)",
+        "id": 9056,
+        "name": "Neck",
+        "svg_region_id": "neck"
+      },
+      "muscle_group_id": 9056,
+      "name": "Splenius cervicis",
+      "sort_order": 2
+    },
+    {
+      "display_name": "Scalenes (scaleni)",
+      "id": 65088,
+      "latin_name": "scaleni",
+      "muscle_group": {
+        "display_name": "Neck (cervix)",
+        "id": 9056,
+        "name": "Neck",
+        "svg_region_id": "neck"
+      },
+      "muscle_group_id": 9056,
+      "name": "Scalenes",
+      "sort_order": 3
+    },
+    {
+      "display_name": "Longus capitis (longus capitis)",
+      "id": 65089,
+      "latin_name": "longus capitis",
+      "muscle_group": {
+        "display_name": "Neck (cervix)",
+        "id": 9056,
+        "name": "Neck",
+        "svg_region_id": "neck"
+      },
+      "muscle_group_id": 9056,
+      "name": "Longus capitis",
+      "sort_order": 4
+    },
+    {
+      "display_name": "Longus colli (longus colli)",
+      "id": 65090,
+      "latin_name": "longus colli",
+      "muscle_group": {
+        "display_name": "Neck (cervix)",
+        "id": 9056,
+        "name": "Neck",
+        "svg_region_id": "neck"
+      },
+      "muscle_group_id": 9056,
+      "name": "Longus colli",
+      "sort_order": 5
+    },
+    {
+      "display_name": "Suboccipitals (suboccipitales)",
+      "id": 65091,
+      "latin_name": "suboccipitales",
+      "muscle_group": {
+        "display_name": "Neck (cervix)",
+        "id": 9056,
+        "name": "Neck",
+        "svg_region_id": "neck"
+      },
+      "muscle_group_id": 9056,
+      "name": "Suboccipitals",
+      "sort_order": 6
+    },
+    {
+      "display_name": "Semispinalis capitis (semispinalis capitis)",
+      "id": 65092,
+      "latin_name": "semispinalis capitis",
+      "muscle_group": {
+        "display_name": "Neck (cervix)",
+        "id": 9056,
+        "name": "Neck",
+        "svg_region_id": "neck"
+      },
+      "muscle_group_id": 9056,
+      "name": "Semispinalis capitis",
+      "sort_order": 7
+    },
+    {
+      "display_name": "Semispinalis cervicis (semispinalis cervicis)",
+      "id": 65093,
+      "latin_name": "semispinalis cervicis",
+      "muscle_group": {
+        "display_name": "Neck (cervix)",
+        "id": 9056,
+        "name": "Neck",
+        "svg_region_id": "neck"
+      },
+      "muscle_group_id": 9056,
+      "name": "Semispinalis cervicis",
+      "sort_order": 8
+    }
+  ]
+}

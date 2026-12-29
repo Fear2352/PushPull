@@ -1,0 +1,12 @@
+{
+  "data": [],
+  "has_more": false,
+  "next_cursor": null,
+  "types_included": [
+    "exercise",
+    "bundle",
+    "workout",
+    "program"
+  ],
+  "warnings": []
+}

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <!--
+        Reaudit Testing Infra Phase 7.2 (2026-04-18) — wire-driver test suite.
+
+        The primary phpunit.xml runs against `CACHE_STORE=array` and
+        `SESSION_DRIVER=array` because every Feature test that doesn't care
+        about persistence runs faster and cleaner that way. But a handful of
+        invariants (Sanctum's CSRF cookie attributes, progressive-throttle
+        persistence across requests) only hold when the cache + session use
+        the same drivers prod does. Running those under array drivers
+        silently passed even when the file driver was misconfigured.
+
+        This config targets ONLY `tests/Wire` and forces the file cache +
+        cookie session pair. It is a small, slow-but-real dedicated run.
+        `make backend-test` chains both phpunit.xml and phpunit.wire.xml.
+    -->
+    <testsuites>
+        <testsuite name="Wire">
+            <directory>tests/Wire</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <!--
+            Mirrors phpunit.xml's forced env (see that file for the
+            `force="true"` rationale). The only deltas are CACHE_STORE
+            (array → file) and SESSION_DRIVER (array → cookie) plus a
+            SESSION_DOMAIN override so wire tests can assert the
+            leading-dot cookie domain that Phase 7.1 declared.
+        -->
+        <env name="APP_ENV" value="testing" force="true"/>
+        <server name="APP_ENV" value="testing" force="true"/>
+        <env name="APP_MAINTENANCE_DRIVER" value="file" force="true"/>
+        <server name="APP_MAINTENANCE_DRIVER" value="file" force="true"/>
+        <env name="BCRYPT_ROUNDS" value="4" force="true"/>
+        <server name="BCRYPT_ROUNDS" value="4" force="true"/>
+        <env name="BROADCAST_CONNECTION" value="null" force="true"/>
+        <server name="BROADCAST_CONNECTION" value="null" force="true"/>
+        <!-- Wire deltas. -->
+        <env name="CACHE_STORE" value="file" force="true"/>
+        <server name="CACHE_STORE" value="file" force="true"/>
+        <env name="SESSION_DRIVER" value="cookie" force="true"/>
+        <server name="SESSION_DRIVER" value="cookie" force="true"/>
+        <env name="SESSION_DOMAIN" value=".push-pull.dev" force="true"/>
+        <server name="SESSION_DOMAIN" value=".push-pull.dev" force="true"/>
+        <env name="SESSION_SECURE_COOKIE" value="true" force="true"/>
+        <server name="SESSION_SECURE_COOKIE" value="true" force="true"/>
+        <env name="SESSION_SAME_SITE" value="lax" force="true"/>
+        <server name="SESSION_SAME_SITE" value="lax" force="true"/>
+        <!-- Same pushpull_test database the primary suite uses. -->
+        <env name="DB_CONNECTION" value="pgsql" force="true"/>
+        <server name="DB_CONNECTION" value="pgsql" force="true"/>
+        <env name="DB_HOST" value="postgres-database" force="true"/>
+        <server name="DB_HOST" value="postgres-database" force="true"/>
+        <env name="DB_PORT" value="5432" force="true"/>
+        <server name="DB_PORT" value="5432" force="true"/>
+        <env name="DB_DATABASE" value="pushpull_test" force="true"/>
+        <server name="DB_DATABASE" value="pushpull_test" force="true"/>
+        <env name="MAIL_MAILER" value="array" force="true"/>
+        <server name="MAIL_MAILER" value="array" force="true"/>
+        <env name="QUEUE_CONNECTION" value="sync" force="true"/>
+        <server name="QUEUE_CONNECTION" value="sync" force="true"/>
+        <env name="SANCTUM_STATEFUL_DOMAINS" value="localhost,127.0.0.1" force="true"/>
+        <server name="SANCTUM_STATEFUL_DOMAINS" value="localhost,127.0.0.1" force="true"/>
+        <env name="PULSE_ENABLED" value="false" force="true"/>
+        <server name="PULSE_ENABLED" value="false" force="true"/>
+        <env name="TELESCOPE_ENABLED" value="false" force="true"/>
+        <server name="TELESCOPE_ENABLED" value="false" force="true"/>
+        <env name="NIGHTWATCH_ENABLED" value="false" force="true"/>
+        <server name="NIGHTWATCH_ENABLED" value="false" force="true"/>
+    </php>
+</phpunit>

@@ -1,0 +1,53 @@
+{
+  "data": [
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "hash": "c568bfd9488712f7abc5873b693e461b29a6ffc809d2b52a38a3665b6111c060",
+      "id": 153,
+      "merge_parent_commit_id": null,
+      "days_count": 7,
+      "message": "7-day PPL-ish split with nested pushes.",
+      "name": "Initial split plan",
+      "parent_commit_id": null
+    }
+  ],
+  "links": {
+    "first": "https://api.push-pull.dev/users/fixture_alice/programs/full-split-program/commits?page=1",
+    "last": "https://api.push-pull.dev/users/fixture_alice/programs/full-split-program/commits?page=1",
+    "next": null,
+    "prev": null
+  },
+  "meta": {
+    "current_page": 1,
+    "from": 1,
+    "last_page": 1,
+    "links": [
+      {
+        "active": false,
+        "label": "&laquo; Previous",
+        "page": null,
+        "url": null
+      },
+      {
+        "active": true,
+        "label": "1",
+        "page": 1,
+        "url": "https://api.push-pull.dev/users/fixture_alice/programs/full-split-program/commits?page=1"
+      },
+      {
+        "active": false,
+        "label": "Next &raquo;",
+        "page": null,
+        "url": null
+      }
+    ],
+    "path": "https://api.push-pull.dev/users/fixture_alice/programs/full-split-program/commits",
+    "per_page": 20,
+    "to": 1,
+    "total": 1
+  }
+}

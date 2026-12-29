@@ -1,0 +1,77 @@
+{
+  "data": [
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "description": "Push Exercises description.",
+      "forked_origin_id": null,
+      "id": 228,
+      "is_forked": false,
+      "is_library": true,
+      "is_starred": false,
+      "name": "Push Exercises",
+      "slug": "push-exercises",
+      "stars_count": 0,
+      "updated_at": "2026-04-18T13:18:12.000000Z",
+      "visibility": "public",
+      "visibility_type_id": 1696
+    },
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "description": "Full Push Bundle description.",
+      "forked_origin_id": null,
+      "id": 229,
+      "is_forked": false,
+      "is_library": true,
+      "is_starred": false,
+      "name": "Full Push Bundle",
+      "slug": "full-push-bundle",
+      "stars_count": 0,
+      "updated_at": "2026-04-18T13:18:12.000000Z",
+      "visibility": "public",
+      "visibility_type_id": 1696
+    }
+  ],
+  "links": {
+    "first": "https://api.push-pull.dev/users/fixture_alice/exercise-bundles?page=1",
+    "last": "https://api.push-pull.dev/users/fixture_alice/exercise-bundles?page=1",
+    "next": null,
+    "prev": null
+  },
+  "meta": {
+    "current_page": 1,
+    "from": 1,
+    "last_page": 1,
+    "links": [
+      {
+        "active": false,
+        "label": "&laquo; Previous",
+        "page": null,
+        "url": null
+      },
+      {
+        "active": true,
+        "label": "1",
+        "page": 1,
+        "url": "https://api.push-pull.dev/users/fixture_alice/exercise-bundles?page=1"
+      },
+      {
+        "active": false,
+        "label": "Next &raquo;",
+        "page": null,
+        "url": null
+      }
+    ],
+    "path": "https://api.push-pull.dev/users/fixture_alice/exercise-bundles",
+    "per_page": 20,
+    "to": 2,
+    "total": 2
+  }
+}

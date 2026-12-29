@@ -1,0 +1,91 @@
+{
+  "data": [
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "hash": "d875cfaf8eb92ee9aead9aecbbf001c55ac7388ce4f4d43cd6ca56272783c275",
+      "id": 184,
+      "merge_parent_commit_id": null,
+      "message": "Add deadlift message.",
+      "name": "Add deadlift",
+      "parent_commit_id": 182
+    },
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "hash": "a6090f608a6cfad12c23213b90224f0745446b58be1db93558563269f7c09186",
+      "id": 185,
+      "merge_parent_commit_id": 184,
+      "message": "Combine both child branches.",
+      "name": "Merge: squat + deadlift",
+      "parent_commit_id": 183
+    },
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "hash": "e83c528494caf1a9d6c55ebf6a8d6d7228f4c4d1fa51b0d5fc88560b4fae54d9",
+      "id": 182,
+      "merge_parent_commit_id": null,
+      "message": "Initial commit message.",
+      "name": "Initial commit",
+      "parent_commit_id": null
+    },
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "hash": "bebea94811b899fc51ff32ef25118d7ac377d0ed14e71058aae468c768ada5bd",
+      "id": 183,
+      "merge_parent_commit_id": null,
+      "message": "Add squat message.",
+      "name": "Add squat",
+      "parent_commit_id": 182
+    }
+  ],
+  "links": {
+    "first": "https://api.push-pull.dev/users/fixture_alice/exercise-bundles/full-push-bundle/commits?page=1",
+    "last": "https://api.push-pull.dev/users/fixture_alice/exercise-bundles/full-push-bundle/commits?page=1",
+    "next": null,
+    "prev": null
+  },
+  "meta": {
+    "current_page": 1,
+    "from": 1,
+    "last_page": 1,
+    "links": [
+      {
+        "active": false,
+        "label": "&laquo; Previous",
+        "page": null,
+        "url": null
+      },
+      {
+        "active": true,
+        "label": "1",
+        "page": 1,
+        "url": "https://api.push-pull.dev/users/fixture_alice/exercise-bundles/full-push-bundle/commits?page=1"
+      },
+      {
+        "active": false,
+        "label": "Next &raquo;",
+        "page": null,
+        "url": null
+      }
+    ],
+    "path": "https://api.push-pull.dev/users/fixture_alice/exercise-bundles/full-push-bundle/commits",
+    "per_page": 20,
+    "to": 4,
+    "total": 4
+  }
+}

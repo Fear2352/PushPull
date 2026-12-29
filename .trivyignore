@@ -1,0 +1,77 @@
+# Trivy CVE allowlist for `make security-scan`.
+#
+# Policy: only add a CVE here if ONE of the following is true:
+#   (a) Upstream has NOT published a fix (the CVE is genuinely
+#       un-actionable right now) AND the risk is accepted with a
+#       documented rationale.
+#   (b) Upstream HAS published a fix but our pinned base image SHA
+#       predates it; the entry is then a short-lived suppression
+#       until the next base-image refresh (tracked separately, with
+#       an Owner + Review date so it cannot linger past the agreed
+#       refresh window).
+#
+# Format: one CVE per line. A comment block explaining the suppression
+# MUST appear on the lines above each CVE id (Owner, Review date,
+# upstream Fixed Version, whether exploitable against our surface).
+# Unreviewed entries get removed during the next reaudit pass.
+#
+# As of RT-21 close-out (2026-04-19) the Trivy gate runs with
+# `--exit-code 1` — any fresh HIGH/CRITICAL CVE not explicitly
+# suppressed below fails `make security-scan`.
+
+# ─────────────────────────────────────────────────────────────────
+# pushpull-postgres-database — gosu binary Go stdlib CVEs
+# ─────────────────────────────────────────────────────────────────
+# Location: /usr/local/bin/gosu in the upstream postgres:18-alpine
+# image. gosu 1.19 is compiled against Go 1.24.6 (stdlib), and the
+# postgres image team has not yet republished with a newer Go
+# toolchain (the freshest postgres:18-alpine digest as of 2026-04-19
+# still ships gosu built with 1.24.6).
+#
+# Why non-exploitable in our usage:
+#   gosu is invoked only by the container entrypoint to switch from
+#   root → postgres user at boot: `exec gosu postgres postgres`. It
+#   does NOT process network input, URLs, archives, or certificates.
+#   The Go stdlib CVEs below cover: net/url parsing (CVE-2026-25679,
+#   CVE-2025-61726), archive/zip consumption (CVE-2025-61728),
+#   crypto/x509 chain building (CVE-2026-32280, CVE-2025-61729),
+#   syscall/unix symlink handling (CVE-2026-32282), and the
+#   net/http cookie-path confused-deputy issue (CVE-2025-68121,
+#   CVE-2025-58183). gosu exercises none of these code paths.
+#
+# Owner: @pB3N1
+# Review: 2026-07-19 (90d) — recheck after next postgres:18-alpine
+# image refresh. If upstream rebuild lands with Go 1.24.13+ the
+# pin can drop.
+CVE-2025-68121
+CVE-2025-58183
+CVE-2025-61726
+CVE-2025-61728
+CVE-2025-61729
+CVE-2026-25679
+CVE-2026-32280
+CVE-2026-32282
+
+# ─────────────────────────────────────────────────────────────────
+# pushpull-react-frontend — vendored npm-internal picomatch
+# ─────────────────────────────────────────────────────────────────
+# Location:
+#   /usr/local/lib/node_modules/npm/node_modules/tinyglobby/node_modules/
+#   picomatch/package.json
+# Part of the npm CLI bundled inside the official node:24-bookworm{,-slim}
+# image — NOT an application dependency. The CVE (picomatch ReDoS via
+# crafted extglob patterns) can only be triggered by an attacker who
+# supplies the glob pattern to picomatch. Our Dockerfile never invokes
+# npm publish / pack / install with user-supplied glob patterns; `npm
+# ci --omit=dev` at build time uses our own package.json shape, and
+# the built prod image doesn't run npm at all.
+#
+# The fix requires the node image team to republish with an npm
+# version that bumps tinyglobby. We track the picomatch version in
+# our own package-lock.json via RT-xx (separate), so app-level
+# usage is already fixed.
+#
+# Owner: @pB3N1
+# Review: 2026-07-19 (90d) — drop when the node:24-bookworm base
+# image's bundled npm ships picomatch ≥4.0.4.
+CVE-2026-33671

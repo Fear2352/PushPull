@@ -1,0 +1,150 @@
+{
+  "data": {
+    "created_at": "2026-04-18T13:18:12.000000Z",
+    "exercise_logs": [
+      {
+        "created_at": "2026-04-18T13:18:12.000000Z",
+        "exercise": {
+          "creator": {
+            "id": 921,
+            "username": "fixture_alice"
+          },
+          "id": 1061,
+          "muscles": [
+            {
+              "category_id": 1696,
+              "category_name": "primary",
+              "muscle_id": 64980,
+              "muscle_name": "Middle chest"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_id": 65016,
+              "muscle_name": "Triceps long head"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_id": 65008,
+              "muscle_name": "Front delts"
+            }
+          ],
+          "name": "Bench Press"
+        },
+        "exercise_id": 1061,
+        "id": 1766,
+        "order_index": 0,
+        "reps": 10,
+        "rir": 2,
+        "set_index": 0,
+        "updated_at": "2026-04-18T13:18:12.000000Z",
+        "weight": 80,
+        "workout_block_exercise_uuid": null,
+        "workout_log_id": 1170
+      },
+      {
+        "created_at": "2026-04-18T13:18:12.000000Z",
+        "exercise": {
+          "creator": {
+            "id": 921,
+            "username": "fixture_alice"
+          },
+          "id": 1061,
+          "muscles": [
+            {
+              "category_id": 1696,
+              "category_name": "primary",
+              "muscle_id": 64980,
+              "muscle_name": "Middle chest"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_id": 65016,
+              "muscle_name": "Triceps long head"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_id": 65008,
+              "muscle_name": "Front delts"
+            }
+          ],
+          "name": "Bench Press"
+        },
+        "exercise_id": 1061,
+        "id": 1767,
+        "order_index": 0,
+        "reps": 8,
+        "rir": 1,
+        "set_index": 1,
+        "updated_at": "2026-04-18T13:18:12.000000Z",
+        "weight": 85,
+        "workout_block_exercise_uuid": null,
+        "workout_log_id": 1170
+      },
+      {
+        "created_at": "2026-04-18T13:18:12.000000Z",
+        "exercise": {
+          "creator": {
+            "id": 921,
+            "username": "fixture_alice"
+          },
+          "id": 1061,
+          "muscles": [
+            {
+              "category_id": 1696,
+              "category_name": "primary",
+              "muscle_id": 64980,
+              "muscle_name": "Middle chest"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_id": 65016,
+              "muscle_name": "Triceps long head"
+            },
+            {
+              "category_id": 1697,
+              "category_name": "secondary",
+              "muscle_id": 65008,
+              "muscle_name": "Front delts"
+            }
+          ],
+          "name": "Bench Press"
+        },
+        "exercise_id": 1061,
+        "id": 1768,
+        "order_index": 0,
+        "reps": 6,
+        "rir": 0,
+        "set_index": 2,
+        "updated_at": "2026-04-18T13:18:12.000000Z",
+        "weight": 90,
+        "workout_block_exercise_uuid": null,
+        "workout_log_id": 1170
+      }
+    ],
+    "id": 1170,
+    "notes": "Felt strong.",
+    "performed_at": "2026-04-10T00:00:00+00:00",
+    "rpe": 8,
+    "updated_at": "2026-04-18T13:18:12.000000Z",
+    "user_active_program_id": null,
+    "user_id": 921,
+    "user_log_index": 1,
+    "workout_commit": {
+      "id": 165,
+      "name": "Increase sets",
+      "workout_creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "workout_id": 210,
+      "workout_name": "Push Day",
+      "workout_slug": "push-day"
+    },
+    "workout_commit_id": 165
+  }
+}

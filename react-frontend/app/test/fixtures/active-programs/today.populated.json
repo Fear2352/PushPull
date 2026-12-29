@@ -1,0 +1,25 @@
+{
+  "date": "2026-04-10",
+  "day_index": 0,
+  "is_rest_day": false,
+  "items": [
+    {
+      "uuid": "11111111-2222-3333-4444-555555555555",
+      "workout_commit_id": 99,
+      "workout_modifier_json": null,
+      "workout_commit": {
+        "id": 99,
+        "name": "Initial commit",
+        "hash": "abc1234567890def1234567890",
+        "workout_id": 42,
+        "workout_name": "Push Day",
+        "workout_slug": "push-day",
+        "workout_creator": {
+          "id": 7,
+          "username": "qa-user"
+        },
+        "blocks": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "finalDisplayedUrl": "https://push-pull.dev/fixture/all-green",
+  "categories": {
+    "performance": { "score": 0.95 },
+    "accessibility": { "score": 1.0 },
+    "best-practices": { "score": 0.96 },
+    "seo": { "score": 0.92 }
+  }
+}

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <testsuites>
+        <testsuite name="Unit">
+            <directory>tests/Unit</directory>
+        </testsuite>
+        <testsuite name="Feature">
+            <directory>tests/Feature</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <!--
+            All <env> entries below use force="true" because the dev Docker
+            container already has APP_ENV / DB_* / SANCTUM_STATEFUL_DOMAINS
+            set in its environment from setup-config/dev/.env.dev. Without
+            `force="true"`, phpunit treats those existing env vars as
+            authoritative and silently ignores the values listed here, which
+            means tests would run against the dev `pushpull_database` instead
+            of `pushpull_test` and Sanctum would reject the test client's
+            referer (causing "Session store not set on request" 500s in the
+            login/logout/password endpoints).
+        -->
+        <env name="APP_ENV" value="testing" force="true"/>
+        <server name="APP_ENV" value="testing" force="true"/>
+        <env name="APP_MAINTENANCE_DRIVER" value="file" force="true"/>
+        <server name="APP_MAINTENANCE_DRIVER" value="file" force="true"/>
+        <env name="BCRYPT_ROUNDS" value="4" force="true"/>
+        <server name="BCRYPT_ROUNDS" value="4" force="true"/>
+        <env name="BROADCAST_CONNECTION" value="null" force="true"/>
+        <server name="BROADCAST_CONNECTION" value="null" force="true"/>
+        <env name="CACHE_STORE" value="array" force="true"/>
+        <server name="CACHE_STORE" value="array" force="true"/>
+        <!--
+            Tests run against a dedicated `pushpull_test` Postgres database
+            (NOT sqlite). This is required because production migrations use
+            `jsonb` columns, which sqlite cannot represent. The test database
+            is created automatically on a fresh dev volume by the postgres
+            init template `postgres-database/conf-templates/002_test_db.sql.template`,
+            and idempotently by `make backend-test` for existing volumes.
+
+            Tests must be run inside the laravel-backend dev container so the
+            `postgres-database` hostname resolves and the env vars from
+            `setup-config/dev/.env.dev` are available. Run via:
+                make backend-test
+            …or directly:
+                docker exec pushpull-laravel-backend-1 php artisan test
+        -->
+        <env name="DB_CONNECTION" value="pgsql" force="true"/>
+        <server name="DB_CONNECTION" value="pgsql" force="true"/>
+        <env name="DB_HOST" value="postgres-database" force="true"/>
+        <server name="DB_HOST" value="postgres-database" force="true"/>
+        <env name="DB_PORT" value="5432" force="true"/>
+        <server name="DB_PORT" value="5432" force="true"/>
+        <env name="DB_DATABASE" value="pushpull_test" force="true"/>
+        <server name="DB_DATABASE" value="pushpull_test" force="true"/>
+        <!--
+            Username and password come from setup-config/dev/.env.dev at
+            container start (DB_USERNAME / DB_PASSWORD). They are NOT hard-coded
+            here so the dev secrets stay out of source control.
+        -->
+        <env name="MAIL_MAILER" value="array" force="true"/>
+        <server name="MAIL_MAILER" value="array" force="true"/>
+        <env name="QUEUE_CONNECTION" value="sync" force="true"/>
+        <server name="QUEUE_CONNECTION" value="sync" force="true"/>
+        <env name="SESSION_DRIVER" value="array" force="true"/>
+        <server name="SESSION_DRIVER" value="array" force="true"/>
+        <!--
+            Sanctum's stateful middleware compares the request Referer
+            against SANCTUM_STATEFUL_DOMAINS. The Laravel test client makes
+            requests to `localhost` by default and the base TestCase sends
+            a `Referer: http://localhost` header on every request, so
+            localhost MUST be in this list or the LoginController crashes
+            with "Session store not set on request" when it tries to call
+            `$request->session()->regenerate()`. Production keeps
+            `push-pull.dev` only via setup-config/dev/.env.dev.
+        -->
+        <env name="SANCTUM_STATEFUL_DOMAINS" value="localhost,127.0.0.1" force="true"/>
+        <server name="SANCTUM_STATEFUL_DOMAINS" value="localhost,127.0.0.1" force="true"/>
+        <env name="PULSE_ENABLED" value="false" force="true"/>
+        <server name="PULSE_ENABLED" value="false" force="true"/>
+        <env name="TELESCOPE_ENABLED" value="false" force="true"/>
+        <server name="TELESCOPE_ENABLED" value="false" force="true"/>
+        <env name="NIGHTWATCH_ENABLED" value="false" force="true"/>
+        <server name="NIGHTWATCH_ENABLED" value="false" force="true"/>
+    </php>
+</phpunit>

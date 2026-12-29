@@ -1,0 +1,178 @@
+networks:
+  frontend:
+    driver: overlay
+
+  backend:
+    driver: overlay
+
+  database:
+    driver: overlay
+    internal: true
+
+services:
+  nginx:
+    # Local-only image tag — built on this host by `make prod-build`. Stack
+    # deploy reads `image:` and ignores `build:`; the local Docker daemon
+    # serves the image because we deploy on the same node we built on.
+    image: pushpull-nginx:local
+    build:
+      context: ./nginx
+      target: prod
+    ports:
+      - target: 80
+        published: 80
+        protocol: tcp
+        mode: ingress
+      - target: 443
+        published: 443
+        protocol: tcp
+        mode: ingress
+    secrets:
+      - nginx.env.prod
+      - prod-push-pull.dev.crt
+      - prod-push-pull.dev.key
+    deploy:
+      replicas: 1
+      resources:
+        limits:
+          cpus: '1'
+          memory: '128m'
+      update_config:
+        parallelism: 1
+        delay: 10s
+      restart_policy:
+        condition: on-failure
+    healthcheck:
+      # Reaudit 1 M3: probe the `/health` location block served by both
+      # vhosts. This verifies nginx is actually handling requests, not
+      # just that TCP port 443 is open. --insecure tolerates the prod
+      # self-signed / CA-signed cert both; we're probing localhost.
+      test:
+        - CMD-SHELL
+        - curl -fsS --insecure --max-time 3 https://localhost/health >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  react-frontend:
+    image: pushpull-react-frontend:local
+    build:
+      context: ./react-frontend
+      target: prod
+      args:
+        # Baked into the client bundle at `npm run build` time. Public value
+        # — appears in browser network requests; not a secret. Override with
+        # `NEXT_PUBLIC_API_URL=... make prod-build` for a different domain.
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-https://api.push-pull.dev}
+    secrets:
+      - react-frontend.env.prod
+    deploy:
+      replicas: 1
+      resources:
+        limits:
+          cpus: '1'
+          memory: '512m'
+      update_config:
+        parallelism: 1
+        delay: 10s
+      restart_policy:
+        condition: on-failure
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://localhost:3000/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+  laravel-backend:
+    image: pushpull-laravel-backend:local
+    build:
+      context: ./laravel-backend
+      target: prod
+    secrets:
+      - laravel-backend.env.prod
+      - laravel_app_key
+      - postgres_database_api_user_password
+    deploy:
+      replicas: 1
+      resources:
+        limits:
+          cpus: '1'
+          memory: '256m'
+      update_config:
+        parallelism: 1
+        delay: 10s
+      restart_policy:
+        condition: on-failure
+    healthcheck:
+      # Reaudit 1 M4: probe Laravel's /up health route through PHP-FPM via
+      # cgi-fcgi instead of a TCP-only `nc` check. /up is wired by
+      # bootstrap/app.php → withRouting(health: '/up') and executes a real
+      # DB query when PHP-FPM processes the request.
+      test:
+        - CMD-SHELL
+        - >-
+          SCRIPT_NAME=/up SCRIPT_FILENAME=/var/www/app/public/index.php
+          REQUEST_METHOD=GET QUERY_STRING=
+          cgi-fcgi -bind -connect 127.0.0.1:9000 >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+  postgres-database:
+    image: pushpull-postgres-database:local
+    build:
+      context: ./postgres-database
+      target: prod
+    secrets:
+      - postgres-database.env.prod
+      - postgres_database_super_user_password
+      - postgres_database_api_user_password
+    deploy:
+      replicas: 1
+      resources:
+        limits:
+          cpus: '1'
+          memory: '512m'
+      update_config:
+        parallelism: 1
+        delay: 10s
+      restart_policy:
+        condition: on-failure
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U pushpull_database_super_user -d pushpull_database -p 5432 || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+secrets:
+  # Per-service env secrets (Reaudit 1 Phase 11 — blast-radius split).
+  # Each service sources ONLY its own env file at entrypoint time. The
+  # react-frontend container no longer sees DB_PASSWORD / APP_KEY /
+  # POSTGRES_*; the nginx container no longer sees Laravel credentials;
+  # the postgres container no longer sees SANCTUM / CORS / APP_*. See
+  # documentation/reaudits/reaudit1_implementation_plan.md Phase 11.
+  nginx.env.prod:
+    external: true
+  react-frontend.env.prod:
+    external: true
+  laravel-backend.env.prod:
+    external: true
+  postgres-database.env.prod:
+    external: true
+  # nginx ssl secrets (unchanged — already per-value).
+  prod-push-pull.dev.crt:
+    external: true
+  prod-push-pull.dev.key:
+    external: true
+  # Laravel secrets (unchanged).
+  laravel_app_key:
+    external: true
+  # postgres secrets (unchanged).
+  postgres_database_super_user_password:
+    external: true
+  postgres_database_api_user_password:
+    external: true

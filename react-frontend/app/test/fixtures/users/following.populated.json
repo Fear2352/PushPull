@@ -1,0 +1,45 @@
+{
+  "data": [
+    {
+      "created_at": "2026-04-27T23:27:46.000000Z",
+      "id": 12,
+      "is_following": false,
+      "username": "fixture_alice"
+    }
+  ],
+  "links": {
+    "first": "https://api.push-pull.dev/users/fixture_bob/following?page=1",
+    "last": "https://api.push-pull.dev/users/fixture_bob/following?page=1",
+    "next": null,
+    "prev": null
+  },
+  "meta": {
+    "current_page": 1,
+    "from": 1,
+    "last_page": 1,
+    "links": [
+      {
+        "active": false,
+        "label": "&laquo; Previous",
+        "page": null,
+        "url": null
+      },
+      {
+        "active": true,
+        "label": "1",
+        "page": 1,
+        "url": "https://api.push-pull.dev/users/fixture_bob/following?page=1"
+      },
+      {
+        "active": false,
+        "label": "Next &raquo;",
+        "page": null,
+        "url": null
+      }
+    ],
+    "path": "https://api.push-pull.dev/users/fixture_bob/following",
+    "per_page": 20,
+    "to": 1,
+    "total": 1
+  }
+}

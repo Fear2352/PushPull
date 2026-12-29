@@ -1,0 +1,192 @@
+{
+  "data": [
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "description": "Back Squat description.",
+      "forked_origin_id": null,
+      "id": 1063,
+      "is_forked": false,
+      "is_library": true,
+      "is_starred": false,
+      "muscles": [
+        {
+          "category_id": 1696,
+          "category_name": "primary",
+          "muscle_display_name": "Rectus femoris (rectus femoris)",
+          "muscle_group_display_name": "Quads (quadriceps femoris)",
+          "muscle_group_id": 9051,
+          "muscle_group_name": "Quads",
+          "muscle_id": 65044,
+          "muscle_name": "Rectus femoris"
+        },
+        {
+          "category_id": 1696,
+          "category_name": "primary",
+          "muscle_display_name": "Gluteus maximus (gluteus maximus)",
+          "muscle_group_display_name": "Glutes (glutei)",
+          "muscle_group_id": 9053,
+          "muscle_group_name": "Glutes",
+          "muscle_id": 65053,
+          "muscle_name": "Gluteus maximus"
+        },
+        {
+          "category_id": 1697,
+          "category_name": "secondary",
+          "muscle_display_name": "Iliocostalis (iliocostalis)",
+          "muscle_group_display_name": "Lower Back (dorsum inferius)",
+          "muscle_group_id": 9044,
+          "muscle_group_name": "Lower Back",
+          "muscle_id": 64999,
+          "muscle_name": "Iliocostalis"
+        }
+      ],
+      "name": "Back Squat",
+      "slug": "back-squat",
+      "stars_count": 0,
+      "updated_at": "2026-04-18T13:18:12.000000Z",
+      "visibility": "public",
+      "visibility_type_id": 1696
+    },
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "description": "Bench Press description.",
+      "forked_origin_id": null,
+      "id": 1061,
+      "is_forked": false,
+      "is_library": true,
+      "is_starred": false,
+      "muscles": [
+        {
+          "category_id": 1696,
+          "category_name": "primary",
+          "muscle_display_name": "Middle chest (pectoralis major sternal head)",
+          "muscle_group_display_name": "Chest (pectoralis)",
+          "muscle_group_id": 9041,
+          "muscle_group_name": "Chest",
+          "muscle_id": 64980,
+          "muscle_name": "Middle chest"
+        },
+        {
+          "category_id": 1697,
+          "category_name": "secondary",
+          "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+          "muscle_group_display_name": "Triceps (extensores brachii)",
+          "muscle_group_id": 9047,
+          "muscle_group_name": "Triceps",
+          "muscle_id": 65016,
+          "muscle_name": "Triceps long head"
+        },
+        {
+          "category_id": 1697,
+          "category_name": "secondary",
+          "muscle_display_name": "Front delts (deltoideus anterior)",
+          "muscle_group_display_name": "Shoulders (deltoideus)",
+          "muscle_group_id": 9045,
+          "muscle_group_name": "Shoulders",
+          "muscle_id": 65008,
+          "muscle_name": "Front delts"
+        }
+      ],
+      "name": "Bench Press",
+      "slug": "bench-press",
+      "stars_count": 0,
+      "updated_at": "2026-04-18T13:18:12.000000Z",
+      "visibility": "public",
+      "visibility_type_id": 1696
+    },
+    {
+      "created_at": "2026-04-18T13:18:12.000000Z",
+      "creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "description": "Overhead Press description.",
+      "forked_origin_id": null,
+      "id": 1064,
+      "is_forked": false,
+      "is_library": true,
+      "is_starred": false,
+      "muscles": [
+        {
+          "category_id": 1696,
+          "category_name": "primary",
+          "muscle_display_name": "Front delts (deltoideus anterior)",
+          "muscle_group_display_name": "Shoulders (deltoideus)",
+          "muscle_group_id": 9045,
+          "muscle_group_name": "Shoulders",
+          "muscle_id": 65008,
+          "muscle_name": "Front delts"
+        },
+        {
+          "category_id": 1697,
+          "category_name": "secondary",
+          "muscle_display_name": "Side delts (deltoideus lateralis)",
+          "muscle_group_display_name": "Shoulders (deltoideus)",
+          "muscle_group_id": 9045,
+          "muscle_group_name": "Shoulders",
+          "muscle_id": 65009,
+          "muscle_name": "Side delts"
+        },
+        {
+          "category_id": 1697,
+          "category_name": "secondary",
+          "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+          "muscle_group_display_name": "Triceps (extensores brachii)",
+          "muscle_group_id": 9047,
+          "muscle_group_name": "Triceps",
+          "muscle_id": 65016,
+          "muscle_name": "Triceps long head"
+        }
+      ],
+      "name": "Overhead Press",
+      "slug": "overhead-press",
+      "stars_count": 0,
+      "updated_at": "2026-04-18T13:18:12.000000Z",
+      "visibility": "public",
+      "visibility_type_id": 1696
+    }
+  ],
+  "links": {
+    "first": "https://api.push-pull.dev/users/fixture_alice/exercises?page=1",
+    "last": "https://api.push-pull.dev/users/fixture_alice/exercises?page=1",
+    "next": null,
+    "prev": null
+  },
+  "meta": {
+    "current_page": 1,
+    "from": 1,
+    "last_page": 1,
+    "links": [
+      {
+        "active": false,
+        "label": "&laquo; Previous",
+        "page": null,
+        "url": null
+      },
+      {
+        "active": true,
+        "label": "1",
+        "page": 1,
+        "url": "https://api.push-pull.dev/users/fixture_alice/exercises?page=1"
+      },
+      {
+        "active": false,
+        "label": "Next &raquo;",
+        "page": null,
+        "url": null
+      }
+    ],
+    "path": "https://api.push-pull.dev/users/fixture_alice/exercises",
+    "per_page": 20,
+    "to": 3,
+    "total": 3
+  }
+}

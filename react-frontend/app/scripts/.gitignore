@@ -1,0 +1,4 @@
+# MuscleMap extractor debug artifacts (per-path coloured SVGs + interactive
+# HTML viewer). Written when `extract-musclemap.mjs` runs with `--debug`.
+# Never commit — they're for local taxonomy-verification work only.
+.musclemap-debug/

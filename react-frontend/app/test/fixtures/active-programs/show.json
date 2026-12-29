@@ -1,0 +1,27 @@
+{
+  "data": {
+    "created_at": "2026-04-18T13:18:12.000000Z",
+    "current_day_index": 1,
+    "end_date": null,
+    "id": 53,
+    "is_complete": false,
+    "program_commit": {
+      "hash": "e190c0c63ec9991b082b8024eeb10065de111fbef25f10559643d5ef3ea54673",
+      "id": 152,
+      "name": "Update day 1 workout",
+      "program_creator": {
+        "id": 921,
+        "username": "fixture_alice"
+      },
+      "program_id": 189,
+      "program_name": "PPL Split",
+      "program_slug": "ppl-split"
+    },
+    "program_commit_id": 152,
+    "repeat_forever": true,
+    "start_date": "2026-04-01",
+    "total_days": 2,
+    "updated_at": "2026-04-18T13:18:12.000000Z",
+    "user_id": 921
+  }
+}

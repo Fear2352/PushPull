@@ -1,0 +1,38 @@
+{
+  "data": [],
+  "links": {
+    "first": "https://api.push-pull.dev/users/fixture_alice/following?page=1",
+    "last": "https://api.push-pull.dev/users/fixture_alice/following?page=1",
+    "next": null,
+    "prev": null
+  },
+  "meta": {
+    "current_page": 1,
+    "from": null,
+    "last_page": 1,
+    "links": [
+      {
+        "active": false,
+        "label": "&laquo; Previous",
+        "page": null,
+        "url": null
+      },
+      {
+        "active": true,
+        "label": "1",
+        "page": 1,
+        "url": "https://api.push-pull.dev/users/fixture_alice/following?page=1"
+      },
+      {
+        "active": false,
+        "label": "Next &raquo;",
+        "page": null,
+        "url": null
+      }
+    ],
+    "path": "https://api.push-pull.dev/users/fixture_alice/following",
+    "per_page": 20,
+    "to": null,
+    "total": 0
+  }
+}

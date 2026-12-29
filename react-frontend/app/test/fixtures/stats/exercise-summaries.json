@@ -1,0 +1,50 @@
+{
+  "data": [
+    {
+      "best_set": {
+        "date": "2026-04-10",
+        "reps": 6,
+        "weight": 90
+      },
+      "estimated_1rm": {
+        "date": "2026-04-10",
+        "estimated_1rm": 108,
+        "reps": 6,
+        "weight": 90
+      },
+      "exercise": {
+        "creator": {
+          "username": "fixture_alice"
+        },
+        "deleted_at": null,
+        "id": 1061,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_id": 64980,
+            "muscle_name": "Middle chest"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_id": 65016,
+            "muscle_name": "Triceps long head"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_id": 65008,
+            "muscle_name": "Front delts"
+          }
+        ],
+        "name": "Bench Press",
+        "slug": "bench-press"
+      },
+      "last_logged_at": "2026-04-10",
+      "total_sets": 3,
+      "total_volume": 2020,
+      "true_1rm": null
+    }
+  ]
+}

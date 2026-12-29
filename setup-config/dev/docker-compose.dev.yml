@@ -1,0 +1,94 @@
+networks:
+  frontend:
+    driver: bridge
+
+  backend:
+    driver: bridge
+
+  database:
+    driver: bridge
+    internal: false
+
+services:
+  nginx:
+    build:
+      context: ./nginx
+      target: dev
+    env_file:
+      - setup-config/dev/env/nginx.env.dev
+    ports:
+      - "443:443"
+      - "80:80"
+    volumes:
+      - ./setup-config/dev/certs:/etc/nginx/certs
+    # Reaudit 1 M2: probe the same /health endpoint prod uses.
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS --insecure --max-time 3 https://localhost/health >/dev/null || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  react-frontend:
+    build:
+      context: ./react-frontend
+      target: dev
+    env_file:
+      - setup-config/dev/env/react-frontend.env.dev
+    volumes:
+      - ./react-frontend/app:/app
+      - /app/node_modules
+      - /app/.next
+    cap_add:
+      - CHOWN
+      - SETGID
+      - SETUID
+    # Reaudit 1 M2: confirm the Next.js dev server is actually serving.
+    # wget is present in the node:24-bookworm base image.
+    healthcheck:
+      test: ["CMD-SHELL", "wget --spider -q http://localhost:3000 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  laravel-backend:
+    build:
+      context: ./laravel-backend
+      target: dev
+    env_file:
+      - setup-config/dev/env/laravel-backend.env.dev
+    volumes:
+      - ./laravel-backend/app:/var/www/app
+      - /var/www/app/vendor
+    # Reaudit 1 L-IN4: wait for postgres to pass its pg_isready probe
+    # before laravel-backend starts, so `php artisan config:cache`
+    # doesn't race the db.
+    depends_on:
+      postgres-database:
+        condition: service_healthy
+    # Reaudit 1 M2: crude readiness probe — verifies the Laravel framework
+    # boots and config loads. Dev does not have `fcgi` installed, so we
+    # don't use the prod cgi-fcgi probe here.
+    healthcheck:
+      test: ["CMD-SHELL", "php artisan route:list --quiet >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+
+  postgres-database:
+    build:
+      context: ./postgres-database
+      target: dev
+    env_file:
+      - setup-config/dev/env/postgres-database.env.dev
+    ports:
+      - "5432:5432"
+    # Reaudit 1 M2: pg_isready is the canonical ready check for postgres.
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB} || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s

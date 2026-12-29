@@ -1,0 +1,37 @@
+DO
+$$
+BEGIN
+  -- Create API user if it doesn't exist
+  IF NOT EXISTS (
+      SELECT FROM pg_catalog.pg_roles
+      WHERE rolname = '${POSTGRES_API_USER}'
+  ) THEN
+      EXECUTE format(
+         'CREATE ROLE %I LOGIN PASSWORD %L',
+         '${POSTGRES_API_USER}',
+         '${POSTGRES_API_USER_PASSWORD}'
+      );
+   END IF;
+END
+$$;
+
+\c "${POSTGRES_DB}"
+
+-- Grant connection rights
+GRANT CONNECT ON DATABASE "${POSTGRES_DB}" TO "${POSTGRES_API_USER}";
+
+-- Grant usage on public schema
+GRANT USAGE ON SCHEMA public TO "${POSTGRES_API_USER}";
+
+-- Grant CRUD privileges on existing tables
+GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO "${POSTGRES_API_USER}";
+
+-- Grant privileges on sequences (needed for SERIAL/IDENTITY columns)
+GRANT USAGE, SELECT, UPDATE ON ALL SEQUENCES IN SCHEMA public TO "${POSTGRES_API_USER}";
+
+-- Ensure future tables/sequences automatically grant only CRUD
+ALTER DEFAULT PRIVILEGES IN SCHEMA public
+   GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO "${POSTGRES_API_USER}";
+
+ALTER DEFAULT PRIVILEGES IN SCHEMA public
+   GRANT USAGE, SELECT, UPDATE ON SEQUENCES TO "${POSTGRES_API_USER}";

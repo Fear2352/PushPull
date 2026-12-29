@@ -1,0 +1,439 @@
+{
+  "data": [
+    {
+      "date": "2026-04-01",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-02",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-03",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-04",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-05",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-06",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-07",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-08",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-09",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-10",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-11",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-12",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-13",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-14",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-15",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-16",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-17",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-18",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-19",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-20",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-21",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-22",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-23",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-24",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-25",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-26",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-27",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-28",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    },
+    {
+      "date": "2026-04-29",
+      "day_index": 0,
+      "is_rest_day": false,
+      "items": [
+        {
+          "uuid": "e28c932d-7d4c-49f5-98c1-5f457dd46cae",
+          "workout_commit": {
+            "id": 165,
+            "name": "Increase sets",
+            "workout_creator": {
+              "id": 921,
+              "username": "fixture_alice"
+            },
+            "workout_id": 210,
+            "workout_name": "Push Day",
+            "workout_slug": "push-day"
+          },
+          "workout_commit_id": 165,
+          "workout_modifier_json": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04-30",
+      "day_index": 1,
+      "is_rest_day": true,
+      "items": []
+    }
+  ]
+}

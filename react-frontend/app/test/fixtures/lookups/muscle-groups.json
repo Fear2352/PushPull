@@ -1,0 +1,132 @@
+{
+  "data": [
+    {
+      "display_name": "Chest (pectoralis)",
+      "id": 9041,
+      "latin_name": "pectoralis",
+      "name": "Chest",
+      "sort_order": 0,
+      "svg_region_id": "chest"
+    },
+    {
+      "display_name": "Upper Back (dorsum superius)",
+      "id": 9042,
+      "latin_name": "dorsum superius",
+      "name": "Upper Back",
+      "sort_order": 1,
+      "svg_region_id": "upper_back"
+    },
+    {
+      "display_name": "Lats (latissimus)",
+      "id": 9043,
+      "latin_name": "latissimus",
+      "name": "Lats",
+      "sort_order": 2,
+      "svg_region_id": "lats"
+    },
+    {
+      "display_name": "Lower Back (dorsum inferius)",
+      "id": 9044,
+      "latin_name": "dorsum inferius",
+      "name": "Lower Back",
+      "sort_order": 3,
+      "svg_region_id": "lower_back"
+    },
+    {
+      "display_name": "Shoulders (deltoideus)",
+      "id": 9045,
+      "latin_name": "deltoideus",
+      "name": "Shoulders",
+      "sort_order": 4,
+      "svg_region_id": "shoulders"
+    },
+    {
+      "display_name": "Biceps (flexores brachii)",
+      "id": 9046,
+      "latin_name": "flexores brachii",
+      "name": "Biceps",
+      "sort_order": 5,
+      "svg_region_id": "biceps"
+    },
+    {
+      "display_name": "Triceps (extensores brachii)",
+      "id": 9047,
+      "latin_name": "extensores brachii",
+      "name": "Triceps",
+      "sort_order": 6,
+      "svg_region_id": "triceps"
+    },
+    {
+      "display_name": "Forearms (antebrachium)",
+      "id": 9048,
+      "latin_name": "antebrachium",
+      "name": "Forearms",
+      "sort_order": 7,
+      "svg_region_id": "forearms"
+    },
+    {
+      "display_name": "Abs (abdominis anterior)",
+      "id": 9049,
+      "latin_name": "abdominis anterior",
+      "name": "Abs",
+      "sort_order": 8,
+      "svg_region_id": "abs"
+    },
+    {
+      "display_name": "Obliques (obliqui abdominis)",
+      "id": 9050,
+      "latin_name": "obliqui abdominis",
+      "name": "Obliques",
+      "sort_order": 9,
+      "svg_region_id": "obliques"
+    },
+    {
+      "display_name": "Quads (quadriceps femoris)",
+      "id": 9051,
+      "latin_name": "quadriceps femoris",
+      "name": "Quads",
+      "sort_order": 10,
+      "svg_region_id": "quads"
+    },
+    {
+      "display_name": "Hamstrings (ischiocrurales)",
+      "id": 9052,
+      "latin_name": "ischiocrurales",
+      "name": "Hamstrings",
+      "sort_order": 11,
+      "svg_region_id": "hamstrings"
+    },
+    {
+      "display_name": "Glutes (glutei)",
+      "id": 9053,
+      "latin_name": "glutei",
+      "name": "Glutes",
+      "sort_order": 12,
+      "svg_region_id": "glutes"
+    },
+    {
+      "display_name": "Adductors (adductores)",
+      "id": 9054,
+      "latin_name": "adductores",
+      "name": "Adductors",
+      "sort_order": 13,
+      "svg_region_id": "adductors"
+    },
+    {
+      "display_name": "Calves (surae)",
+      "id": 9055,
+      "latin_name": "surae",
+      "name": "Calves",
+      "sort_order": 14,
+      "svg_region_id": "calves"
+    },
+    {
+      "display_name": "Neck (cervix)",
+      "id": 9056,
+      "latin_name": "cervix",
+      "name": "Neck",
+      "sort_order": 15,
+      "svg_region_id": "neck"
+    }
+  ]
+}

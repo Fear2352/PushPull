@@ -1,0 +1,65 @@
+{
+  "data": {
+    "group_volumes": [
+      {
+        "muscle_group_display_name": "Chest (pectoralis)",
+        "muscle_group_id": 9041,
+        "muscle_group_name": "Chest",
+        "raw_volume": 2020,
+        "svg_region_id": "chest",
+        "weighted_volume": 2020
+      },
+      {
+        "muscle_group_display_name": "Shoulders (deltoideus)",
+        "muscle_group_id": 9045,
+        "muscle_group_name": "Shoulders",
+        "raw_volume": 2020,
+        "svg_region_id": "shoulders",
+        "weighted_volume": 1010
+      },
+      {
+        "muscle_group_display_name": "Triceps (extensores brachii)",
+        "muscle_group_id": 9047,
+        "muscle_group_name": "Triceps",
+        "raw_volume": 2020,
+        "svg_region_id": "triceps",
+        "weighted_volume": 1010
+      }
+    ],
+    "muscle_volumes": [
+      {
+        "muscle_display_name": "Middle chest (pectoralis major sternal head)",
+        "muscle_group_display_name": "Chest (pectoralis)",
+        "muscle_group_id": 9041,
+        "muscle_group_name": "Chest",
+        "muscle_id": 64980,
+        "muscle_name": "Middle chest",
+        "raw_volume": 2020,
+        "svg_region_id": "chest",
+        "weighted_volume": 2020
+      },
+      {
+        "muscle_display_name": "Front delts (deltoideus anterior)",
+        "muscle_group_display_name": "Shoulders (deltoideus)",
+        "muscle_group_id": 9045,
+        "muscle_group_name": "Shoulders",
+        "muscle_id": 65008,
+        "muscle_name": "Front delts",
+        "raw_volume": 2020,
+        "svg_region_id": "shoulders",
+        "weighted_volume": 1010
+      },
+      {
+        "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+        "muscle_group_display_name": "Triceps (extensores brachii)",
+        "muscle_group_id": 9047,
+        "muscle_group_name": "Triceps",
+        "muscle_id": 65016,
+        "muscle_name": "Triceps long head",
+        "raw_volume": 2020,
+        "svg_region_id": "triceps",
+        "weighted_volume": 1010
+      }
+    ]
+  }
+}

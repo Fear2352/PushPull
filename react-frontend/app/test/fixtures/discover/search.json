@@ -1,0 +1,595 @@
+{
+  "data": [
+    {
+      "data": {
+        "created_at": "2026-04-18T13:18:12.000000Z",
+        "creator": {
+          "id": 921,
+          "username": "fixture_alice"
+        },
+        "description": "Bench Press description.",
+        "forked_origin_id": null,
+        "id": 1061,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Middle chest (pectoralis major sternal head)",
+            "muscle_group_display_name": "Chest (pectoralis)",
+            "muscle_group_id": 9041,
+            "muscle_group_name": "Chest",
+            "muscle_id": 64980,
+            "muscle_name": "Middle chest"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Triceps long head (triceps brachii caput longum)",
+            "muscle_group_display_name": "Triceps (extensores brachii)",
+            "muscle_group_id": 9047,
+            "muscle_group_name": "Triceps",
+            "muscle_id": 65016,
+            "muscle_name": "Triceps long head"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Front delts (deltoideus anterior)",
+            "muscle_group_display_name": "Shoulders (deltoideus)",
+            "muscle_group_id": 9045,
+            "muscle_group_name": "Shoulders",
+            "muscle_id": 65008,
+            "muscle_name": "Front delts"
+          }
+        ],
+        "name": "Bench Press",
+        "slug": "bench-press",
+        "stars_count": 0,
+        "updated_at": "2026-04-18T13:18:12.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:32.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the neck. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 994,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Longus colli (longus colli)",
+            "muscle_group_display_name": "Neck (cervix)",
+            "muscle_group_id": 9056,
+            "muscle_group_name": "Neck",
+            "muscle_id": 65090,
+            "muscle_name": "Longus colli"
+          }
+        ],
+        "name": "Seeder: Bench Press #480",
+        "slug": "seeder-bench-press-480",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:32.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:32.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the adductors. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 954,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Psoas minor (psoas minor)",
+            "muscle_group_display_name": "Adductors (adductores)",
+            "muscle_group_id": 9054,
+            "muscle_group_name": "Adductors",
+            "muscle_id": 65071,
+            "muscle_name": "Psoas minor"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Middle traps (trapezius medius)",
+            "muscle_group_display_name": "Upper Back (dorsum superius)",
+            "muscle_group_id": 9042,
+            "muscle_group_name": "Upper Back",
+            "muscle_id": 64986,
+            "muscle_name": "Middle traps"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Rhomboid major (rhomboideus major)",
+            "muscle_group_display_name": "Upper Back (dorsum superius)",
+            "muscle_group_id": 9042,
+            "muscle_group_name": "Upper Back",
+            "muscle_id": 64988,
+            "muscle_name": "Rhomboid major"
+          }
+        ],
+        "name": "Seeder: Bench Press #440",
+        "slug": "seeder-bench-press-440",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:32.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:32.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the glutes. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 914,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Obturator internus (obturator internus)",
+            "muscle_group_display_name": "Glutes (glutei)",
+            "muscle_group_id": 9053,
+            "muscle_group_name": "Glutes",
+            "muscle_id": 65058,
+            "muscle_name": "Obturator internus"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Articularis genus (articularis genus)",
+            "muscle_group_display_name": "Quads (quadriceps femoris)",
+            "muscle_group_id": 9051,
+            "muscle_group_name": "Quads",
+            "muscle_id": 65048,
+            "muscle_name": "Articularis genus"
+          }
+        ],
+        "name": "Seeder: Bench Press #400",
+        "slug": "seeder-bench-press-400",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:32.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:32.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the hamstrings. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 874,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Biceps femoris short head (biceps femoris caput breve)",
+            "muscle_group_display_name": "Hamstrings (ischiocrurales)",
+            "muscle_group_id": 9052,
+            "muscle_group_name": "Hamstrings",
+            "muscle_id": 65050,
+            "muscle_name": "Biceps femoris short head"
+          }
+        ],
+        "name": "Seeder: Bench Press #360",
+        "slug": "seeder-bench-press-360",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:32.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:32.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the quads. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 834,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Vastus medialis (vastus medialis)",
+            "muscle_group_display_name": "Quads (quadriceps femoris)",
+            "muscle_group_id": 9051,
+            "muscle_group_name": "Quads",
+            "muscle_id": 65046,
+            "muscle_name": "Vastus medialis"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Serratus anterior (serratus anterior)",
+            "muscle_group_display_name": "Chest (pectoralis)",
+            "muscle_group_id": 9041,
+            "muscle_group_name": "Chest",
+            "muscle_id": 64983,
+            "muscle_name": "Serratus anterior"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Semimembranosus (semimembranosus)",
+            "muscle_group_display_name": "Hamstrings (ischiocrurales)",
+            "muscle_group_id": 9052,
+            "muscle_group_name": "Hamstrings",
+            "muscle_id": 65052,
+            "muscle_name": "Semimembranosus"
+          }
+        ],
+        "name": "Seeder: Bench Press #320",
+        "slug": "seeder-bench-press-320",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:32.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:32.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the abs. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 794,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Pyramidalis (pyramidalis)",
+            "muscle_group_display_name": "Abs (abdominis anterior)",
+            "muscle_group_id": 9049,
+            "muscle_group_name": "Abs",
+            "muscle_id": 65041,
+            "muscle_name": "Pyramidalis"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Semispinalis cervicis (semispinalis cervicis)",
+            "muscle_group_display_name": "Neck (cervix)",
+            "muscle_group_id": 9056,
+            "muscle_group_name": "Neck",
+            "muscle_id": 65093,
+            "muscle_name": "Semispinalis cervicis"
+          }
+        ],
+        "name": "Seeder: Bench Press #280",
+        "slug": "seeder-bench-press-280",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:32.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:31.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the forearms. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 754,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Extensor pollicis brevis (extensor pollicis brevis)",
+            "muscle_group_display_name": "Forearms (antebrachium)",
+            "muscle_group_id": 9048,
+            "muscle_group_name": "Forearms",
+            "muscle_id": 65035,
+            "muscle_name": "Extensor pollicis brevis"
+          }
+        ],
+        "name": "Seeder: Bench Press #240",
+        "slug": "seeder-bench-press-240",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:31.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:31.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the biceps. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 714,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Brachioradialis (brachioradialis)",
+            "muscle_group_display_name": "Biceps (flexores brachii)",
+            "muscle_group_id": 9046,
+            "muscle_group_name": "Biceps",
+            "muscle_id": 65015,
+            "muscle_name": "Brachioradialis"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Middle traps (trapezius medius)",
+            "muscle_group_display_name": "Upper Back (dorsum superius)",
+            "muscle_group_id": 9042,
+            "muscle_group_name": "Upper Back",
+            "muscle_id": 64986,
+            "muscle_name": "Middle traps"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Gluteus minimus (gluteus minimus)",
+            "muscle_group_display_name": "Glutes (glutei)",
+            "muscle_group_id": 9053,
+            "muscle_group_name": "Glutes",
+            "muscle_id": 65055,
+            "muscle_name": "Gluteus minimus"
+          }
+        ],
+        "name": "Seeder: Bench Press #200",
+        "slug": "seeder-bench-press-200",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:31.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:31.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the shoulders. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 674,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Rear delts (deltoideus posterior)",
+            "muscle_group_display_name": "Shoulders (deltoideus)",
+            "muscle_group_id": 9045,
+            "muscle_group_name": "Shoulders",
+            "muscle_id": 65010,
+            "muscle_name": "Rear delts"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Biceps short head (biceps brachii caput breve)",
+            "muscle_group_display_name": "Biceps (flexores brachii)",
+            "muscle_group_id": 9046,
+            "muscle_group_name": "Biceps",
+            "muscle_id": 65013,
+            "muscle_name": "Biceps short head"
+          }
+        ],
+        "name": "Seeder: Bench Press #160",
+        "slug": "seeder-bench-press-160",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:31.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:31.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the lower back. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 634,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Intertransversarii (intertransversarii)",
+            "muscle_group_display_name": "Lower Back (dorsum inferius)",
+            "muscle_group_id": 9044,
+            "muscle_group_name": "Lower Back",
+            "muscle_id": 65006,
+            "muscle_name": "Intertransversarii"
+          }
+        ],
+        "name": "Seeder: Bench Press #120",
+        "slug": "seeder-bench-press-120",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:31.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:31.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the lats. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 594,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Latissimus dorsi (latissimus dorsi)",
+            "muscle_group_display_name": "Lats (latissimus)",
+            "muscle_group_id": 9043,
+            "muscle_group_name": "Lats",
+            "muscle_id": 64997,
+            "muscle_name": "Latissimus dorsi"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Extensor carpi radialis longus (extensor carpi radialis longus)",
+            "muscle_group_display_name": "Forearms (antebrachium)",
+            "muscle_group_id": 9048,
+            "muscle_group_name": "Forearms",
+            "muscle_id": 65028,
+            "muscle_name": "Extensor carpi radialis longus"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Gastrocnemius lateral head (gastrocnemius caput laterale)",
+            "muscle_group_display_name": "Calves (surae)",
+            "muscle_group_id": 9055,
+            "muscle_group_name": "Calves",
+            "muscle_id": 65073,
+            "muscle_name": "Gastrocnemius lateral head"
+          }
+        ],
+        "name": "Seeder: Bench Press #080",
+        "slug": "seeder-bench-press-080",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:31.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    },
+    {
+      "data": {
+        "created_at": "2026-04-17T10:35:31.000000Z",
+        "creator": {
+          "id": 860,
+          "username": "qa-user"
+        },
+        "description": "Bench Press targeting the chest. A compound movement used for hypertrophy and strength development. Focus on controlled eccentric tempo, full range of motion, and consistent breathing. Programmed variations include pause reps, tempo work, and cluster sets depending on the training phase. Well-suited for both accumulation and intensification blocks across beginner to advanced trainees.",
+        "forked_origin_id": null,
+        "id": 554,
+        "is_forked": false,
+        "is_library": true,
+        "is_starred": false,
+        "muscles": [
+          {
+            "category_id": 1696,
+            "category_name": "primary",
+            "muscle_display_name": "Lower chest (pectoralis major costal head)",
+            "muscle_group_display_name": "Chest (pectoralis)",
+            "muscle_group_id": 9041,
+            "muscle_group_name": "Chest",
+            "muscle_id": 64981,
+            "muscle_name": "Lower chest"
+          },
+          {
+            "category_id": 1697,
+            "category_name": "secondary",
+            "muscle_display_name": "Triceps lateral head (triceps brachii caput laterale)",
+            "muscle_group_display_name": "Triceps (extensores brachii)",
+            "muscle_group_id": 9047,
+            "muscle_group_name": "Triceps",
+            "muscle_id": 65017,
+            "muscle_name": "Triceps lateral head"
+          }
+        ],
+        "name": "Seeder: Bench Press #040",
+        "slug": "seeder-bench-press-040",
+        "stars_count": 0,
+        "updated_at": "2026-04-17T10:35:31.000000Z",
+        "visibility": "public",
+        "visibility_type_id": 1696
+      },
+      "type": "exercise"
+    }
+  ],
+  "has_more": false,
+  "next_cursor": null,
+  "types_included": [
+    "exercise",
+    "bundle",
+    "workout",
+    "program"
+  ],
+  "warnings": []
+}

@@ -1,0 +1,13 @@
+-- Dev/test database used by the Laravel feature test suite.
+--
+-- The phpunit.xml config points `DB_DATABASE` at `pushpull_test` so that
+-- `RefreshDatabase` can drop/create tables freely without nuking the
+-- developer's primary `pushpull_database` data. The test database uses
+-- the same superuser as `pushpull_database` so the trait can run
+-- `migrate:fresh` between test runs without needing extra grants.
+--
+-- This template only runs in dev (the dev postgres entrypoint sources
+-- it via `entrypoint.base.sh`). Production never sees this file.
+
+SELECT 'CREATE DATABASE pushpull_test'
+WHERE NOT EXISTS (SELECT FROM pg_database WHERE datname = 'pushpull_test')\gexec
